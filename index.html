@@ -1,0 +1,2442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICACECS 2027</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="./assets/27/favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="./assets/27/favicon.ico">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css?v=20270806">
+  <style>
+    /* Custom styling for active sections */
+    .content-section {
+      display: none;
+    }
+
+    .content-section.active {
+      display: block;
+    }
+
+
+    .blinking-highlight {
+      color: rgb(0, 0, 0);
+      background-color: #c5ffc5;
+      padding: 10px;
+      border-radius: 8px;
+      animation: blink 3s infinite;
+    }
+
+    .closed-message {
+      color: red;
+      font-weight: bold;
+      margin-top: 10px;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Static Top Bar -->
+  <div class="static-top-bar text-white py-2 text-center" style="background-color: #003366;">
+    8th International Conference on Advances in Computer Engineering and Communication Systems (ONLINE)
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <!-- Decorative Shapes -->
+    <div class="shape shape-circle-1"></div>
+    <div class="shape shape-circle-2"></div>
+    <div class="shape shape-square-1"></div>
+    <div class="shape shape-triangle"></div>
+
+    <div class="header-body">
+      <!-- Logo Bar -->
+      <div class="logo-bar">
+        <div class="logo-group">
+          <!-- Top Row: Springer and CSI -->
+          <div class="logo-row">
+            <div class="logo-item">
+              <img src="./assets/27/springer.webp?v=20270205" alt="Springer">
+            </div>
+            <div class="logo-item csi-logo">
+              <img src="./assets/27/csi logo.svg?v=20270205" alt="CSI">
+            </div>
+          </div>
+          <!-- Middle Row: ICACECS Logo (Larger) -->
+          <div class="logo-row">
+            <div class="logo-item icacecs-logo">
+              <img src="./assets/27/ICACECS.png?v=20270205" alt="ICACECS Logo">
+            </div>
+          </div>
+          <!-- Bottom Row: Presidency and UNT -->
+          <div class="logo-row">
+            <div class="logo-item">
+              <img src="./assets/27/Presidency University logo.webp?v=20270205" alt="Presidency University">
+            </div>
+            <div class="logo-item">
+              <img src="./assets/27/college_of_information_green_stacked_w_eagle_01.png?v=20270205"
+                alt="College of Information">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Center Content -->
+      <div class="header-center">
+        <h1 class="hero-title">ICACECS 2027</h1>
+        <div class="date-badge">6th & 7th August 2027</div>
+      </div>
+
+      <!-- Organizer Section -->
+      <div class="organizer-section">
+        <div class="org-block">
+          <span class="org-label">Organized By</span>
+          <p class="dept-name">Department of Computer Science and Engineering</p>
+          <p class="inst-name">Vallurupalli Nageswara Rao Vignana Jyothi Institute of Engineering and Technology</p>
+        </div>
+
+        <div class="collaboration-divider">
+          <span>In Collaboration With</span>
+        </div>
+
+        <div class="org-block">
+          <p class="inst-name">University of North Texas, College of Information, USA</p>
+        </div>
+
+        <div class="collaboration-divider">
+          <span>Co – Located At</span>
+        </div>
+
+        <div class="org-block">
+          <p class="inst-name">Presidency University, Bengaluru, India</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Scrolling Text -->
+  <div class="scrolling-container py-2" style="background-color: #E8F4F8; color: #001f3f; font-weight: 500;">
+    <div class="scrolling-content">
+      <div class="link-container">
+      All the presented papers will be published in Springer Nature series <b style="font-weight: 800;">“Smart
+        Innovation, Systems and Technologies”       </b>  
+      <a href="./assets/27/Tracks wise Schedule.pdf" target="_blank" rel="noopener noreferrer">
+            Detailed Track Wise Schedule
+      </a>
+      <a href="./assets/27/invitation.pdf" target="_blank" rel="noopener noreferrer">
+            ICACECS 2027 Invitation
+      </a>
+      <a href="./assets/27/ICACECS_2027_final_schedule.pdf" target="_blank" rel="noopener noreferrer">
+            ICACECS 2027 Schedule
+      </a>
+      <a href="https://youtube.com/@vnrvjietcse7772?si=U2zRpD6SPJJ5zIuL" target="_blank" rel="noopener noreferrer">
+            Youtube Link
+      </a>
+    </div>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-primary">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto w-100 justify-content-between">
+          <li class="nav-item"><a class="nav-link" href="javascript:void(0)" onclick="showSection('home')">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript:void(0)"
+              onclick="showSection('call-for-paper')">Call For Paper</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript:void(0)"
+              onclick="showSection('publications')">Publication</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript:void(0)"
+              onclick="showSection('programme-schedule')">Programme Schedule</a></li>
+
+          <!-- Committees Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="javascript:void(0)" id="navbarDropdown" role="button"
+              aria-expanded="false">Committees</a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('chief-patrons')">CHIEF
+                  PATRONS</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('patrons')">PATRONS</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('convenor')">CONVENOR</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)"
+                  onclick="showSection('co-convenor')">CO-CONVENOR</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)"
+                  onclick="showSection('organizing-chair')">ORGANIZING CHAIR</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('programme-chair')">PROGRAMME
+                  CHAIR</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)"
+                  onclick="showSection('programme-co-chair')">PROGRAMME CO-CHAIR</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('honorary-chair')">HONORARY
+                  CHAIR</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('general-chair')">GENERAL
+                  CHAIR</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('general-co-chair')">GENERAL
+                  CO-CHAIR</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('editorial-board')">EDITORIAL
+                  BOARD</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)"
+                  onclick="showSection('international-advisory-committee')">INTERNATIONAL ADVISORY COMMITTEE</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)"
+                  onclick="showSection('national-advisory-committee')">NATIONAL ADVISORY COMMITTEE</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)"
+                  onclick="showSection('technical-committee')">TECHNICAL COMMITTEE</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('reviewers')">REVIEW
+                  COMMITTEE</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="javascript:void(0)" onclick="showSection('keynote')">Keynote
+              Session</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript:void(0)"
+              onclick="showSection('registration')">Registration</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript:void(0)" onclick="showSection('contact-us')">Contact
+              Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript:void(0)"
+              onclick="showSection('gallery')">Gallery</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="javascript:void(0)" id="navbarDropdownPrevious" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">Previous Conferences</a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownPrevious">
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('icacecs2020')">ICACECS
+                  2020</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('icacecs2021')">ICACECS
+                  2021</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('icacecs2022')">ICACECS
+                  2022</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('icacecs2023')">ICACECS
+                  2023</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" onclick="showSection('icacecs2024')">ICACECS
+                  2024</a></li>
+              <li><a class="dropdown-item" href="./2025/index.html" target="_blank">ICACECS 2025</a></li>
+              <li><a class="dropdown-item" href="./2026/index.html" target="_blank">ICACECS 2026</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container mt-4">
+    <section id="home" class="content-section ">
+      <div class="row">
+        <!-- <div class="col"></div> -->
+        <div class="col-sm-8 pl-5 mt-5 border-right">
+          <h3>ICACECS 2027</h3>
+          <p style="text-align:justify"><br />
+            The <b>Department of Computer Science and Engineering, VNRVJIET</b>, successfully organized a <b>2-Day
+              International Conference</b> "International Conference on Advances in Computer Engineering and
+            Communication Systems (ICACECS)" (ICACECS 2020, ICACECS 2021, ICACECS 2022, ICACECS 2023, ICACECS 2024, ICACECS 2025 and ICACECS 2026) consecutively for <b>7 years</b>. This conference is conducted in association with "Springer
+            Nature International" the publication partner and technically sponsored by <b>Computer Society of India
+              (CSI)</b>. Every year, there is an overwhelming response from researchers around the globe publishing
+            their research contributions. Continuing this legacy, the 8th International Conference ICACECS 2027 is now
+            scheduled to be conducted on 6th and 7th August 2027 in online with the themes "Smart Innovations in
+            Mezzanine Technologies,
+            Data Analytics, Knowledge Engineering Networks, and Communication Systems" and "Intelligent Systems through
+            Human-Centric
+            Technologies and Data Driven Insights" which is the theme of the conference. The <b>8th International Conference ICACECS 2027</b> is now scheduled to be conducted on <b>6th and 7th August
+              2027</b> in collaboration with <b>University of North Texas, College of Information, USA</b>, co-located
+            at <b>Presidency University, Bengaluru, India</b>.
+          </p>
+          <p style="text-align:justify"><b>ICACECS 2026</b> is organized in collaboration with <b>University of North Texas, College of Information, USA</b>, co-located at <b>Presidency University, Bengaluru, India</b>.<br><b>ICACECS 2025</b> is organized in collaboration with <b>Vignana Jyothi
+              Institute of Management, Hyderabad, India</b>, <b>Institut Mines-Telecom Business School,
+              Evry-Courcouronnes, France</b>, <b>The Assam Kaziranga University, Assam, India</b> and <b>Mohan Babu
+              University, Tirupati, India</b>.<br><b>ICACECS 2024</b> is organized in collaboration with <b>THE
+              UNIVERSITY OF THE WEST INDIES (UWI), AT MONA, JAMAICA</b> and <b>Mohan Babu University, Tirupati,
+              India</b>.<br><b>ICACECS 2023</b> is organized in collaboration with <b>THE UNIVERSITY OF THE WEST INDIES
+              (UWI), AT MONA, JAMAICA</b>.</p>
+          <p style="text-align:justify">
+            Authors are solicited to contribute their submissions illustrating research results, innovations, and
+            significant advances in the fields of Artificial Intelligence, Machine learning, Smart Systems, Networks,
+            and Communication Systems, Quantum computing, Knowledge Engineering and Ontology, Internet of Things,
+            Education Technology and Business Engineering.
+          </p>
+          <p style="text-align:justify">
+            ICACECS 2027 is a Convergence forum bringing together scholars from different countries to participate and
+            transform the Research Landscape of the globe and carve a Road Map for Implementation. It provides a
+            valuable networking opportunity and brings a new era for the Research scholars, Students, Professors, and
+            Industrialists providing insights to the recent trends and developments in the field of Computer Science
+            with a special focus on Mezzanine technologies.
+          </p>
+
+
+          <!--
+    <p style="text-align:center">Submit your paper through<br />
+    <a href="https://easychair.org/conferences/?conf=icacecs2023">EasyChair</a></p>-->
+
+          <!--<p>&nbsp;</p>-->
+          <h3>Our Institute - VNRVJIET</h3>
+          <!--<p>&nbsp;</p>-->
+
+          <p style="text-align:justify">
+            Vallurupalli Nageswara Rao Vignana Jyothi Institute of Engineering and Technology (VNRVJIET), established in
+            the year 1995, is a unique institution that charts distinct pathways towards Academic and Research
+            excellence. VNRVJIET provides a value-added curriculum that is driven by robust infrastructure, highly
+            qualified and competent staff and a vision to be a top ranked institution that is primed by research and
+            innovation. It has become and remains one of the most distinguished and premier institutions of higher
+            education in the State of Telangana.
+          </p>
+
+          <p style="text-align:justify">Committed to fundamental long-term research and innovation in leading-edge
+            technologies, performs a diverse and expanded set of activities like,</p>
+
+
+          <ul>
+            <li style="text-align: justify;">Producing high-quality engineers with the required skills and knowledge at
+              different levels (undergraduate, postgraduate).</li>
+            <li style="text-align: justify;">Exploring new horizons through fundamental research.</li>
+            <li style="text-align: justify;">Continuous improvement of knowledge repository and domain expertise.</li>
+            <li style="text-align: justify;">Encouraging new ideas and proposals through research awards and
+              remuneration.</li>
+            <li style="text-align: justify;">Becoming a source for innovation, addressing societal needs, and developing
+              new products leading to revenue generation.</li>
+          </ul>
+
+          <!--<p>&nbsp;</p>-->
+
+          <p style="text-align:center">Reach Us at:<br />
+            <a href="http://vnrvjiet.ac.in/">VNRVJIET</a>
+          </p>
+
+
+          <h3>Our Department - CSE</h3>
+
+          <!--<p>&nbsp;</p>-->
+
+          <p style="text-align:justify">
+            The Department of Computer Science and Engineering (CSE), established in the year 1995, evolved towards
+            enhancing Computing and its applications to build the intellectual capital of the society. The department is
+            witnessing a period of exciting growth and opportunity propelled by the growth of technology and its
+            recognition through excellence.
+            <br>
+            <br>
+            <!--CSE department offers 6 UnderGraduate (UG) courses:- -->
+            CSE department offers 2 UnderGraduate (UG) courses:-
+
+          </p>
+
+          <ol>
+            <li style="text-align: justify;">Computer Science and Engineering </li>
+            <li style="text-align: justify;">Computer Science and Business Systems (CSBS) in collaboration with Tata
+              Consultancy Services ( TCS ).</li>
+
+          </ol>
+          and offers two PG Courses in
+          <ol>
+            <li style="text-align: justify;">Software Engineering (SE)</li>
+            <li style="text-align: justify;">Computer Science Engineering (CSE)</li>
+          </ol>
+
+          <p style="text-align:justify">CSE department provides state-of-art laboratories equipped with the latest
+            infrastructure. Committed and competent faculty keep abreast of the upcoming technologies, through
+            continuous participation in seminars and workshops, registering for the advanced courses through MOOCs
+            and acquiring merit certifications.</p>
+
+          <p style="text-align:justify">
+            The Computer Science students get placed every year in national and multinational companies with a very good
+            average pay package. The inter/intra collegiate competitions conducted by the department, provide a platform
+            for enhancing knowledge base, soft skills and team spirit.</p>
+
+
+
+          <p style="text-align:justify">The CSE department is involved in pioneering research with Global excellence and
+            local relevance in cutting-edge technologies like Image Processing, Augmented Reality, Data Analytics,
+            Internet of Things, Mezzanine Technologies, Networks and has several publications to its creditlisted in
+            SCOPUS, Web of Science, SCI indexed, etc.</p>
+          <!--
+    <p style="text-align:justify">&nbsp;</p>
+    
+    <p style="text-align:justify">&nbsp;</p>
+    -->
+          <p style="text-align:center">for more information, visit us at &nbsp;<a href="http://vnrvjiet.ac.in/cse.php"
+              target="_blank">www.vnrvjiet.ac.in/cse.php</a></p>
+
+          <!--<p>&nbsp;</p>
+    
+    <p>&nbsp;</p>-->
+
+
+        </div>
+        <div class="col-sm-4 pr-5 mt-5">
+          <p class="blinking-highlight">
+            The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service
+            was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as
+            well as for software development and support.
+          </p>
+
+          <div class="para" style="width: auto;">
+            <center>
+              <p style="font-size: 25px; color: red;" id="emo"></p>
+            </center><br>
+
+          <div class="card shadow mb-4 bg-white rounded">
+              <a href="assets/27/invitation.pdf" target="_blank" rel="noopener noreferrer">
+                <div class="card-body">
+                  <center>
+                    <h4><strong>ICACECS 2027 Invitation</strong></h4>
+                  </center>
+                </div>
+                <a href="assets/27/Tracks wise Schedule.pdf" target="_blank" rel="noopener noreferrer">
+                <div class="card-body">
+                  <center>
+                    <h4><strong>Detailed Track Wise Schedule</strong></h4>
+                  </center>
+                </div>
+                <a href="assets/27/ICACECS_2027_final_schedule.pdf" target="_blank" rel="noopener noreferrer">
+                <div class="card-body">
+                  <center>
+                    <h4><strong>ICACECS 2027 Schedule</strong></h4>
+                  </center>
+                </div>
+                <a href="https://youtube.com/@vnrvjietcse7772?si=U2zRpD6SPJJ5zIuL" target="_blank" rel="noopener noreferrer">
+                <div class="card-body">
+                  <center>
+                    <h4><strong>Youtube Link</strong></h4>
+                  </center>
+                </div>
+              </a>
+
+          </div>
+          
+            <div class="card shadow mb-5 bg-white rounded">
+              <div class="card-body">
+                <center>
+
+                  <p>
+                    <a href="https://cmt3.research.microsoft.com/ICACECS2027" id="submissionLink-2" target="_blank">
+                      Link for Paper submission - ICACECS 2027
+                    </a>
+                  </p>
+                  <p style="color: red; margin-bottom: 0;">
+                    <strong>* All the final camera ready papers must be submitted in the latex format only</strong>
+                  </p>
+                  <!-- <div id="msg-2" class="closed-message">Submissions opening soon</div> -->
+
+                </center>
+              </div>
+            </div>
+            <div class="card shadow mb-4 bg-white rounded">
+              <a href="assets/27/ICACECS 2027_Flyer.pdf?v=20270505" target="_blank" rel="noopener noreferrer">
+                <div class="card-body">
+                  <center>
+                    <h4><strong>ICACECS 2027 Flyer</strong></h4>
+                  </center>
+                </div>
+              </a>
+
+            </div>
+
+            <div>
+              <p class="promo-highlight">
+                Early Bird Registration: Get ₹1000/- off for Indian Authors and $15 USD off for Foreign Authors. Offer
+                valid till July 19th 2027.
+              </p>
+            </div>
+
+            <div class="card shadow mb-5 bg-white rounded">
+              <!-- <a href="" target="_blank" rel="noopener noreferrer"> -->
+              <div class="card-body">
+                <a href="https://forms.gle/rz6ZLQbkz8JRVHDZ8" target="_blank" rel="noopener noreferrer">
+                  <center>Inviting Reviewers</center>
+                </a>
+              </div>
+              <!-- </a> -->
+            </div>
+
+
+          </div>
+
+          <h3>Important Dates</h3>
+          <div class="important-dates-container"
+            style="background-color: #e3f2fd; padding: 20px; border-radius: 10px; margin: 20px 0;">
+            <div style="margin-bottom: 15px;">
+              <strong>Last Date of Paper Submission:</strong><br>
+              <span style="color: #1976d2; font-weight: bold;">15th June 2027</span>
+            </div>
+            <div style="margin-bottom: 15px;">
+              <strong>Notification of Accepted Papers:</strong><br>
+              <span style="color: #1976d2; font-weight: bold;">16th July 2027</span>
+            </div>
+            <div style="margin-bottom: 15px;">
+              <strong>Early Bird Registration:</strong><br>
+              <span style="color: #1976d2; font-weight: bold;">19th July 2027</span>
+            </div>
+            <div style="margin-bottom: 15px;">
+              <strong>Last date for final Registrations &</strong><br>
+              <strong>Camera ready copy submission:</strong><br>
+              <span style="color: #1976d2; font-weight: bold;">28th July 2027</span>
+            </div>
+          </div>
+          <h3 class="visitor-heading">Number of Visitors</h3>
+          <div class="visitor-counter-container">
+            <img
+              src="https://hitwebcounter.com/counter/counter.php?page=19541234&style=0006&nbdigits=6&type=page&initCount=0"
+              title="Counter Widget" alt="Visit counter For Websites" border="0" />
+          </div>
+
+          <h5 class=" border-bottom fw-bold mt-4 mb-2">
+            CONVENORS
+          </h5>
+          <ul class="convenors-list ms-3">
+            <li>Dr. B. V. Kiranmayee, Professor, VNRVJIET</li>
+            <li>Dr. S. Nagini, Professor, VNRVJIET</li>
+          </ul>
+
+          <h5 class="border-bottom fw-bold mt-4 mb-2">
+            GENERAL CHAIR
+          </h5>
+          <ul class="general-chairs-list ms-3">
+            <li>Junhua Ding, Reinburg Endowed Professor, Chair of Data Science Department, UNT</li>
+            <li>Dr. Myneni Madhu Bala, VNRVJIET, Hyderabad, India.</li>
+            <li>Dr. Redrowthu Vijaya Saraswathi, VNRVJIET, Hyderabad, India.</li>
+            <li>Dr. Nekkanti Venkata Sailaja, VNRVJIET, Hyderabad, India.</li>
+          </ul>
+
+          <h5 class="border-bottom fw-bold mt-4 mb-2">
+            PROGRAMME CHAIRS
+          </h5>
+          <ul class="programme-chair-list ms-3">
+            <li>Dr. P. Tejaswi, Asst. Prof., VNRVJIET</li>
+            <li>Dr. N. Sandeep Chaitanya, Asst. Prof., VNRVJIET</li>
+          </ul>
+
+          <h5 class="border-bottom fw-bold mt-4 mb-2">
+            PROGRAMME CO-CHAIRS
+          </h5>
+          <ul class="programme-co-chair-list ms-3">
+            <li style="white-space: nowrap;">Dr. M. Ravi Kanth, Sr. Asst. Prof., VNRVJIET</li>
+            <li style="white-space: nowrap;">Dr. P. Bharath Kumar Chowdary, Asst. Prof., VNRVJIET</li>
+          </ul>
+
+        </div>
+        <h5 class="text-center m-3">PREVIOUS PROCEEDINGS</h5>
+        <div class="books-container">
+
+          <a href="https://link.springer.com/book/10.1007/978-981-15-9293-5" target="_blank" class="book-item"
+            style="text-decoration: none; color: inherit;">
+            <img class="book-image" src="./assets/shared/proceedings/2020_LAIS.webp" alt="ICACECS 2020 - LAIS">
+            <h3 class="book-title">ICACECS 2020 - LAIS</h3>
+          </a>
+          <a href="https://link.springer.com/book/10.1007/978-981-33-4046-6" target="_blank" class="book-item"
+            style="text-decoration: none; color: inherit;">
+            <img class="book-image" src="./assets/shared/proceedings/2020_AIS.webp" alt="ICACECS 2020 - AIS">
+            <h3 class="book-title">ICACECS 2020 - AIS</h3>
+          </a>
+          <a href="https://link.springer.com/book/10.1007/978-981-33-4046-6" target="_blank" class="book-item"
+            style="text-decoration: none; color: inherit;">
+            <img class="book-image" src="./assets/shared/proceedings/2021_AIS.webp" alt="ICACECS 2021 - AIS">
+            <h3 class="book-title">ICACECS 2021 - AIS</h3>
+          </a>
+          <a href="https://link.springer.com/book/10.1007/978-981-16-7389-4" target="_blank" class="book-item"
+            style="text-decoration: none; color: inherit;">
+            <img class="book-image" src="./assets/shared/proceedings/2022_LNNS.webp" alt="ICACECS 2022 - LNNS">
+            <h3 class="book-title">ICACECS 2022 - LNNS</h3>
+          </a>
+          <a href="https://www.atlantis-press.com/proceedings/series/ahcs" target="_blank" class="book-item"
+            style="text-decoration: none; color: inherit;">
+            <img class="book-image" src="./assets/shared/proceedings/2023book.jpg" alt="ICACECS 2023 - AHCS">
+            <h3 class="book-title mt-3">ICACECS 2023 - AHCS</h3>
+          </a>
+          <a href="https://link.springer.com/book/10.1007/978-981-96-4410-0" target="_blank" class="book-item"
+            style="text-decoration: none; color: inherit;">
+            <img class="book-image" src="./assets/shared/proceedings/2024book.jpg" alt="ICACECS 2024">
+            <h3 class="book-title">ICACECS 2024</h3>
+          </a>
+          <a href="https://link.springer.com/book/9783032221131" target="_blank" class="book-item"
+            style="text-decoration: none; color: inherit;">
+            <img class="book-image" src="./assets/shared/proceedings/2025 vol 1.webp" alt="ICACECS 2025 - Vol 1">
+            <h3 class="book-title">ICACECS 2025 - Vol 1</h3>
+          </a>
+          <a href="https://link.springer.com/book/9783032221179" target="_blank" class="book-item"
+            style="text-decoration: none; color: inherit;">
+            <img class="book-image" src="./assets/shared/proceedings/2025 vol 2.webp" alt="ICACECS 2025 - Vol 2">
+            <h3 class="book-title">ICACECS 2025 - Vol 2</h3>
+          </a>
+
+        </div>
+        <!-- Sponsors Section -->
+        <section class="sponsors-section py-5">
+          <div class="container">
+            <h3 class="text-center fw-bold mb-5">SPONSORS</h3>
+
+            <div class="sponsors-gallery">
+              <div class="side-images left">
+                <img src="./assets/27/sponsor1.png" alt="Sponsor 1">
+                <img src="./assets/27/sponsor2.png" alt="Sponsor 2">
+              </div>
+
+              <div class="center-image">
+                <img src="./assets/27/mainsponsor.png" alt="Main Sponsor">
+              </div>
+
+              <div class="side-images right">
+                <img src="./assets/27/sponsor3.png" alt="Sponsor 3">
+                <img src="./assets/27/sponsor4.png" alt="Sponsor 4">
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="container-fluid">
+          <div class="d-flex justify-content-center mb-2 mt-5 align-items-center">
+            <img src="./assets/shared/hyd.png" width="1000px" alt="Footer Image" class="img-fluid">
+          </div>
+        </div>
+    </section>
+
+    <section id="call-for-paper" class="content-section">
+      <h2 class="call-for-papers-title">Call For Papers</h2>
+      <p class="call-for-papers-description">
+        <strong>8th INTERNATIONAL CONFERENCE ON ADVANCES IN COMPUTER ENGINEERING AND COMMUNICATION SYSTEMS
+          (ICACECS-2027)</strong> invites original work in the broad areas of Computer Engineering and Communication
+        Systems. The major themes are identified (but not limited to) and listed below under the Conference Tracks.
+      </p>
+
+      <h3 class="author-guidelines-title">AUTHOR GUIDELINES</h3>
+      <div class="blinking-highlight">
+        <strong>Important Notice:</strong> The submission of research papers is presently restricted to foreign authors,
+        in accordance with the requests received via email from the majority of our international contributors.
+      </div>
+      <ul class="author-guidelines-list">
+        <li>Authors should submit their papers only through the Microsoft CMT Conference link. Create/sign up for a
+          Microsoft CMT account and upload your paper.</li>
+        <li>The papers which are not in the prescribed format will be subjected to rejection without any judgment on its
+          quality.</li>
+        <li>All the final camera ready papers must be submitted in the latex format only</li>
+        <li>Plagiarism report of the content exceeding the acceptable range will not be permitted for presentation.</li>
+        <li>All papers that conform to submission guidelines will be peer-reviewed and evaluated based on originality,
+          innovation, technical and/or research content/depth, correctness, relevance to conference, contributions, and
+          readability.</li>
+        <li>At least one author of an accepted paper should register for their paper to be presented/published. The
+          co-authors can pay the participant amount to attend the conference/workshop(s).</li>
+        <li>If an author has got more than one accepted paper, each paper has to be registered separately.</li>
+        <li>The conference proceedings will be shared in SOFT COPY to the Registered Author ONLY.</li>
+        <li>The registration doesnot cover accommodation, transportation, etc.</li>
+        <li>If you have any queries or clarifications on registration, please email to <a
+            href="mailto:icacecs2027crc@gmail.com">icacecs2027crc@gmail.com</a></li>
+      </ul>
+
+      <p>
+
+        <b>International Author Incentive:</b><br>
+        Manuscripts submitted with contributing authors affiliated with international institutions will receive a
+        registration fee waiver of $40 as a token of encouragement for global research collaboration
+      </p>
+
+      <p>
+        <b>Incentive for International Submissions:</b><br>
+        Manuscripts of pure international origin with all contributing authors affiliated exclusively with international
+        institutions will be eligible for a registration fee waiver of $50 as part of our effort to promote and support
+        global research collaboration.
+      </p>
+      <h3 class="submission-title">
+        <a href="https://cmt3.research.microsoft.com/ICACECS2027" target="_blank">Submit Your Paper</a>
+      </h3>
+      <center>
+        <div id="msg" class="closed-message">Submissions opening soon</div>
+      </center>
+
+      <p class="submission-links">
+        Before submission, Please go through<br />
+        <a href="https://www.springer.com/gp/authors-editors/editors/publishing-ethics-for-journals/4176"
+          target="_blank">Springer publication ethics and guidelines.</a><br />
+        <a href="./assets/shared/Springer_Guidelines_for_Authors_of_Proceedings.pdf">Springer Proceedings
+          Guidelines for Authors</a>
+      </p>
+
+      <p class="submission-links">
+        <strong><a href="./assets/shared/LaTex+Package.zip" target="_blank"
+            style="text-decoration: underline;">LaTeX Template</a></strong>
+      </p>
+
+      <p class="template-links">
+        <a href="https://www.springer.com/us/authors-editors/conference-proceedings/conference-proceedings-guidelines"
+          target="_blank">
+          You can also download templates from Springer Website
+        </a>
+      </p>
+      <ul class="template-links-list">
+        <li>ICACECS-2027_Copyright Form Pdf</li>
+        <li><a href="https://forms.gle/aTnys82kDdTrRyhr5" target="_blank" rel="noopener noreferrer"
+            style="text-decoration: underline; font-size: inherit;">ICACECS-2027 Registration Form</a></li>
+      </ul>
+
+
+      <h3 class="conference-tracks-title border-bottom">Conference Tracks</h3>
+
+      <div class="track">
+        <h2 class="track-title border-bottom fw-bold">Mezzanine Technologies</h2>
+        <ul>
+          <li>Artificial Intelligence and Machine Learning</li>
+          <li>Assistive Technologies</li>
+          <li>Augmented Cognition</li>
+          <li>Deep Learning and Evolutionary Systems</li>
+          <li>Blockchain Technologies</li>
+          <li>High-Performance Computing</li>
+          <li>Quantum Computing</li>
+        </ul>
+      </div>
+
+      <div class="track">
+        <h2 class="track-title border-bottom fw-bold">Big Data and Data Analytics</h2>
+        <ul>
+          <li>Big Data and Intelligent Transportation</li>
+          <li>Business Analytics & Data Engineering</li>
+          <li>Cyber Security & Information Retrieval Systems</li>
+          <li>Agricultural Informatics and Communication</li>
+          <li>Community Information Systems</li>
+          <li>Semantic Web and Ontologies</li>
+        </ul>
+      </div>
+
+      <div class="track">
+        <h2 class="track-title border-bottom fw-bold">Cloud, IoT and Distributed Computing</h2>
+        <ul>
+          <li>Sensors, Technology and Network</li>
+          <li>Control Engineering</li>
+          <li>Computer-Aided Diagnosis</li>
+          <li>System Architectures and Platforms</li>
+          <li>Service-Oriented Architectures</li>
+          <li>Smart Devices</li>
+          <li>Pattern Recognition and Analysis</li>
+          <li>Communication Architecture</li>
+        </ul>
+      </div>
+
+      <div class="track">
+        <h2 class="track-title border-bottom fw-bold">Smart Systems</h2>
+        <ul>
+          <li>Smart Grid Systems, Intelligent Control, and Robotics</li>
+          <li>Smart Communication System Models</li>
+          <li>Communication in Wireless Multimedia Sensor Networks</li>
+          <li>Smart Energy Networks & Multi-Agent Systems</li>
+          <li>Wearables, Body Sensor Networks</li>
+          <li>Green Computing</li>
+          <li>Gaming Engineering</li>
+        </ul>
+      </div>
+
+      <div class="track">
+        <h2 class="track-title border-bottom fw-bold">Networks and Communication Systems</h2>
+        <ul>
+          <li>Computing Smart Spaces and Personal Area Networks</li>
+          <li>Social Network Behaviors</li>
+          <li>5G Networks & Internet of Things (IoT)</li>
+          <li>Internet Security and Privacy Localization</li>
+          <li>Mobile and Ubiquitous Computing</li>
+          <li>4G and Long Term Evolution (LTE)</li>
+        </ul>
+      </div>
+
+      <div class="track">
+        <h2 class="track-title border-bottom fw-bold">Generative AI for Advanced Computing</h2>
+        <ul>
+          <li>Generative AI for efficient algorithms in distributed and parallel systems</li>
+          <li>Automation in system architecture design using AI</li>
+          <li>Deepfake detection</li>
+          <li>Network traffic prediction and optimization</li>
+          <li>Signal processing and Transmission</li>
+          <li>Real-time translation and natural language processing</li>
+        </ul>
+      </div>
+
+      <div class="track">
+        <h2 class="track-title border-bottom fw-bold">Business and Entrepreneurship in Technology</h2>
+        <ul>
+          <li>Blockchain Technology</li>
+          <li>E-commerce platforms</li>
+          <li>Business Intelligence</li>
+          <li>AI/ML frameworks</li>
+          <li>Cloud solutions</li>
+          <li>Cybersecurity in Business</li>
+        </ul>
+      </div>
+
+      <div class="track">
+        <h2 class="track-title border-bottom fw-bold">Data-Driven Decision-Making in Business</h2>
+        <ul>
+          <li>Data Mining</li>
+          <li>Predictive Analytics</li>
+          <li>Sentiment Analysis</li>
+          <li>Big Data Frameworks</li>
+          <li>Visualization Tools</li>
+          <li>Security Technologies</li>
+        </ul>
+
+      </div>
+
+
+    </section>
+
+    <section id="publications" class="content-section">
+      <h5>All accepted and presented papers will be published in Springer Nature Scopus Indexed series: <strong>"Smart
+          Innovations, Systems and Technologies" </strong></h5>
+      <p>
+
+        <b>International Author Incentive:</b><br>
+        Manuscripts submitted with contributing authors affiliated with international institutions will receive a
+        registration fee waiver of $40 as a token of encouragement for global research collaboration
+      </p>
+
+      <p>
+        <b>Incentive for International Submissions:</b><br>
+        Manuscripts of pure international origin with all contributing authors affiliated exclusively with international
+        institutions will be eligible for a registration fee waiver of $50 as part of our effort to promote and support
+        global research collaboration.
+      </p>
+    </section>
+
+    <section id="programme-schedule" class="content-section">
+      <h2 class="border-bottom">Programme Schedule</h2>
+      <div class="text-center mt-4 mb-4">
+        <div class="button-container">
+          <a href="./assets/27/invitation.pdf" target="_blank" class="btn btn-primary">
+            ICACECS 2027 Invitation
+          </a>
+
+          <a href="./assets/27/Tracks wise Schedule.pdf" target="_blank" class="btn btn-primary">
+            Detailed Track Wise Schedule
+          </a>
+          <a href="./assets/27/ICACECS_2027_final_schedule.pdf" target="_blank" class="btn btn-primary">
+            ICACECS 2027 Schedule
+          </a>
+
+          <a href="https://youtube.com/@vnrvjietcse7772?si=U2zRpD6SPJJ5zIuL" target="_blank" class="btn btn-primary">
+            Youtube Link
+          </a>
+      </div>
+      </div>
+      <div class="inaugural-session-sg mt-4">
+        <h3 class="text-center fw-bold" style="color: #1565c0; margin-bottom: 10px;">
+          Inaugural Session - 6th August 2027
+        </h3>
+        <h4 class="text-center fw-bold" style="color: #e65100; margin-bottom: 25px;">
+          CHIEF GUEST
+        </h4>
+
+        <div class="speakers-container-sg">
+          <!-- Chief Guest Profile -->
+          <div class="speaker-profile-card-sg shadow bg-white">
+            <div class="speaker-avatar-wrap-sg portrait-frame">
+              <img src="./assets/27/Prof.A.Govardhan.jpg" alt="Prof. A. Govardhan" class="speaker-img-sg">
+            </div>
+            <div class="speaker-content-sg">
+              <div class="speaker-meta-sg">
+                <h3 class="speaker-name-sg">Prof. A. Govardhan</h3>
+                <p class="speaker-title-sg" style="font-weight: 500;">
+                  B.E. (CSE), Osmania University, Hyderabad • M.Tech (CS), JNU, New Delhi • Ph.D (CSE), JNTU, Hyderabad
+                  • PG Diploma in Leadership, EMERITUS, Singapore
+                </p>
+                <p class="speaker-title-sg" style="font-weight: normal; color: #64748b;">
+                  FIE, FCSI, C.Eng, FIETE, FISDS, FCSRC
+                </p>
+                <p class="speaker-org-sg">Vice Chancellor, RGUKT Basar</p>
+                <p class="speaker-title-sg" style="margin-top: 4px;">
+                  <a href="mailto:vc@rgukt.ac.in"
+                    style="color: #d32f2f; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                      class="bi bi-envelope-fill" viewBox="0 0 16 16" style="vertical-align: middle;">
+                      <path
+                        d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z" />
+                    </svg>
+                    vc@rgukt.ac.in
+                  </a>
+                </p>
+              </div>
+              <hr class="speaker-divider-sg">
+              <div class="speaker-body-sg">
+                <h5 class="bio-heading-sg">Biography</h5>
+                <p class="speaker-bio-sg">
+                  Prof. A. Govardhan is a Senior Professor of Computer Science & Engineering with 30 years of teaching
+                  and research experience. He has served in and held several academic and administrative positions
+                  including Rector, JNTU Hyderabad; Registrar I/c, JNTUH; Principal (JNTUH CEH, JNTUH CEJ); Director,
+                  School of Information Technology, JNTUH; Director of Evaluation; Nodal Officer (JNTUH CER); Head,
+                  Dept. of CSE, JNTUH CEH; and Chairman & Member on Boards of Studies of various State & Central
+                  Universities.
+                </p>
+                <br>
+                <p class="speaker-bio-sg">
+                  He did his 10th standard from Z.P.H.S. Choutuppal, B.E. (CSE) from Osmania University, M.Tech from JNU
+                  New Delhi, Ph.D from JNTU Hyderabad, and Post Graduate Diploma in Leadership from EMERITUS Singapore
+                  (a collaborative programme of Tuck Executive Education at Dartmouth, Columbia Business School
+                  Executive Education and MIT Management Executive Education).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Guest of Honor Section -->
+          <h4 class="text-center fw-bold" style="color: #e65100; margin-top: 30px; margin-bottom: 25px;">
+            GUEST OF HONOR
+          </h4>
+
+          <div class="speaker-profile-card-sg shadow bg-white">
+            <div class="speaker-avatar-wrap-sg portrait-frame">
+              <img src="./assets/27/BalaPrasadPeddigari.jpeg" alt="Mr. Bala Prasad Peddigari" class="speaker-img-sg">
+            </div>
+            <div class="speaker-content-sg">
+              <div class="speaker-meta-sg">
+                <h3 class="speaker-name-sg">Mr. Bala Prasad Peddigari</h3>
+                <p class="speaker-title-sg" style="font-weight: 500;">
+                  Chief Innovation Officer, Technology Advisor, and Deep Tech Evangelist
+                </p>
+                <p class="speaker-org-sg">Principal Consultant & Global Head – Technology Advisory Services</p>
+                <p class="speaker-title-sg" style="font-weight: normal; color: #64748b;">
+                  Technology, Software & Services Business Group, Tata Consultancy Services (TCS)
+                </p>
+              </div>
+              <hr class="speaker-divider-sg">
+              <div class="speaker-body-sg">
+                <h5 class="bio-heading-sg">Biography</h5>
+                <p class="speaker-bio-sg">
+                  Mr. Bala Prasad Peddigari is a Chief Innovation Officer, Technology Advisor, and Deep Tech Evangelist
+                  with over 27 years at Tata Consultancy Services (TCS), leading purpose-driven transformation programs
+                  that fuse emerging technologies with strategic business outcomes. In his current role as Principal
+                  Consultant & Global Head – Technology Advisory Services for the Technology, Software & Services
+                  Business Group, he helps C-suite leaders and enterprises reimagine growth through Generative AI,
+                  Multi-Edge Computing, Multi-Cloud, Metaverse, 5G, and Enterprise Architecture.
+                </p>
+                <br>
+                <p class="speaker-bio-sg">
+                  His mission is to translate technology vision into tangible business impact. As a technology thought
+                  leader, keynote speaker, and practitioner, he has built and mentored high-performing product
+                  development teams, driven co-innovation programs, and executed Technology Evaluation Programs (TEP)
+                  and Technology Adoption Programs (TAP) to accelerate market-ready solutions. He thrives at the
+                  intersection of innovation ecosystems, industry-academia collaboration, and purpose-driven business
+                  growth.
+                </p>
+                <br>
+                <p class="speaker-bio-sg" style="font-weight: 600; margin-bottom: 8px;">
+                  Actively serves in leadership positions across influential technology bodies, including:
+                </p>
+                <ul class="speaker-bio-sg" style="margin-left: 20px; list-style-type: disc; line-height: 1.6;">
+                  <li>Vice-Chair, IEEE Hyderabad Section</li>
+                  <li>Chair, FTCCI ICT Committee</li>
+                  <li>Secretary, Internet Society India Hyderabad Chapter</li>
+                  <li>Executive Fellow, Woxsen University</li>
+                  <li>Board of Studies Member, Computer Science & AI departments in six leading engineering institutions
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Valedictory Chief Guest Section -->
+          <h4 class="text-center fw-bold" style="color: #1565c0; margin-top: 30px; margin-bottom: 25px;">
+            VALEDICTORY SESSION - 7th AUGUST 2027
+          </h4>
+          <h4 class="text-center fw-bold" style="color: #e65100; margin-bottom: 25px;">
+            CHIEF GUEST
+          </h4>
+
+
+          <div class="speaker-profile-card-sg shadow bg-white">
+            <div class="speaker-avatar-wrap-sg portrait-frame">
+              <img src="./assets/27/Peeyush_Gupta.jpg" alt="Mr. Peeyush Gupta" class="speaker-img-sg">
+            </div>
+            <div class="speaker-content-sg">
+              <div class="speaker-meta-sg">
+                <h3 class="speaker-name-sg">Mr. Peeyush Gupta</h3>
+                <p class="speaker-org-sg">Real Time Information Specialist</p>
+                <p class="speaker-title-sg" style="font-weight: normal; color: #64748b;">
+                  National Mission for Clean Ganga (NMCG), Department of Water Resources, River Development &amp; Ganga
+                  Rejuvenation, Ministry of Jal Shakti
+                </p>
+              </div>
+              <hr class="speaker-divider-sg">
+              <div class="speaker-body-sg">
+                <h5 class="bio-heading-sg">Biography</h5>
+                <p class="speaker-bio-sg">
+                  Mr. Peeyush Gupta is serving as Real Time Information Specialist with the National Mission for Clean
+                  Ganga (NMCG), Department of Water Resources, River Development &amp; Ganga Rejuvenation, Ministry of
+                  Jal Shakti. He is also the nodal officer for the Ganga Knowledge Centre and PRAYAG (Platform for
+                  Real-time Analysis of Yamuna, Ganga, and tributaries). He leads the design and execution of geospatial
+                  and real-time monitoring projects under the Namami Gange flagship programme, covering 11 states of the
+                  Ganga basin. His work spans a wide spectrum, including river water quality monitoring, STP performance
+                  tracking, industrial pollution assessment, LiDAR &amp; UAV mapping, cultural and microbial mapping,
+                  wetland &amp; spring rejuvenation, aquifer studies, afforestation &amp; biodiversity mapping, sand
+                  mining, and high-resolution climate scenario analysis. Mr. Gupta has been instrumental in several
+                  policy-level interventions and R&amp;D projects in collaboration with premier organizations like ISRO,
+                  NRSC, Survey of India, DST, CSIR, IITs, and international partners. He is a Working Group Member of
+                  the Ministry of Jal Shakti on Satellite Data Utilization, and contributes to national planning
+                  projects such as small river rejuvenation under Jal Shakti Abhiyan I &amp; II. Since 2017, he has also
+                  served as National Evaluator for the Smart India Hackathon and student thesis competitions of NIUA
+                  &amp; NMCG. With over 16 years of professional experience, he holds an M.Sc. in Environmental
+                  Sciences, M. Tech. in Remote Sensing &amp; GIS, and an MBA in Environmental Management, along with
+                  advanced certifications in GIS and river basin management. He has authored 30+ research papers, 10
+                  book chapters, and 25 articles, and serves on editorial boards of several international journals. A
+                  life member of professional bodies including ISPRS, ISG, ISRS, and ISC, he has also represented India
+                  in Israel, Oman, and Bhutan. Recognized for his contributions, he has received multiple prestigious
+                  awards including the Esri Special Achievement in GIS Award (2022), India Water Awards (2022 &amp;
+                  2024), India Geospatial Leadership Award, and SRM Eminent Alumni Award (2024). Mr. Gupta continues to
+                  play a pivotal role in advancing G-governance and integrated river basin management in India.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <h4 class="text-center fw-bold" style="color: #e65100; margin-top: 30px; margin-bottom: 25px;">
+            GUEST OF HONOUR
+          </h4>
+
+          <div class="speaker-profile-card-sg shadow bg-white">
+            <div class="speaker-avatar-wrap-sg portrait-frame">
+              <img src="https://incois.gov.in/images/common/director.jpg" alt="Dr. Balakrishnan Nair T.M"
+                class="speaker-img-sg">
+            </div>
+            <div class="speaker-content-sg">
+              <div class="speaker-meta-sg">
+                <h3 class="speaker-name-sg">Dr. Balakrishnan Nair T.M</h3>
+                <p class="speaker-org-sg">Director, INCOIS, India</p>
+                <p class="speaker-title-sg" style="font-weight: normal; color: #64748b;">
+                  Indian National Centre for Ocean Information Services, Ministry of Earth Sciences, Government of India
+                </p>
+              </div>
+              <hr class="speaker-divider-sg">
+              <div class="speaker-body-sg">
+                <h5 class="bio-heading-sg">Biography</h5>
+                <p class="speaker-bio-sg">
+                  Dr. T. M. Balakrishnan Nair is the Director of the Indian National Centre for Ocean Information
+                  Services (INCOIS), Hyderabad, under the Ministry of Earth Sciences, Government of India. He is one
+                  of the founder members of INCOIS and has over 30 years of experience as a researcher in operational
+                  oceanography.
+                </p>
+                <br>
+                <p class="speaker-bio-sg">
+                  He has played a key role in establishing real-time ocean observing systems and developing ocean
+                  forecast and early warning services for India and several Indian Ocean Rim countries. His work has
+                  also advanced ocean data and information products for shipping, ports, offshore energy, coastal
+                  tourism, and fishing stakeholders.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="speaker-profile-card-sg shadow bg-white">
+            <div class="speaker-avatar-wrap-sg portrait-frame">
+              <img src="./assets/27/Dr_R_Mahalakshmi.jpg" alt="Dr. R. Mahalakshmi" class="speaker-img-sg">
+            </div>
+            <div class="speaker-content-sg">
+              <div class="speaker-meta-sg">
+                <h3 class="speaker-name-sg">Dr. R. Mahalakshmi, MCA, M.Phil., Ph.D.</h3>
+                <p class="speaker-org-sg">Professor & Associate Dean, Presidency School of Information Science,
+                  Presidency University, Bengaluru</p>
+              </div>
+              <hr class="speaker-divider-sg">
+              <div class="speaker-body-sg">
+                <h5 class="bio-heading-sg">Biography</h5>
+                <p class="speaker-bio-sg">
+                  Dr. R. Mahalakshmi is a distinguished academician with 30 years of experience in higher education,
+                  research, curriculum development, and academic leadership. She currently serves as Professor and
+                  Associate Dean at the Presidency School of Information Science, Presidency University, Bengaluru.
+                </p>
+                <br>
+                <p class="speaker-bio-sg">
+                  Her research interests include Information Retrieval, Artificial Intelligence, Machine Learning,
+                  and Data Analytics. She is a recognized Ph.D. supervisor, having successfully guided six doctoral
+                  scholars, with four research scholars currently pursuing their Ph.D. under her supervision.
+                </p>
+                <br>
+                <p class="speaker-bio-sg">
+                  She has played a pivotal role in designing and revising curricula for undergraduate and
+                  postgraduate programmes. She has published 25+ research papers in reputed international journals,
+                  authored book chapters with IGI Global and Routledge, and has four published patents to her
+                  credit. Dr. Mahalakshmi has also organized and led several AICTE-sponsored Faculty Development
+                  Programmes, national conferences, and research initiatives, significantly contributing to academic
+                  excellence and innovation.
+                </p>
+              </div>
+            </div>
+          </div>
+          <h4 class="text-center fw-bold" style="color: #1565c0; margin-top: 30px; margin-bottom: 25px;">
+            PRE CONFERENCE WORKSHOP
+          </h4>
+          <div class="speaker-profile-card-sg shadow bg-white">
+            <div class="speaker-avatar-wrap-sg portrait-frame">
+              <img src="./assets/27/Vamsi_Krishna_Katakam.jpeg" alt="Mr. Vamshi Krishna Katakam" class="speaker-img-sg">
+            </div>
+            <div class="speaker-content-sg">
+              <div class="speaker-meta-sg">
+                <h3 class="speaker-name-sg">Mr. Vamshi Krishna Katakam</h3>
+                <p class="speaker-org-sg">Freelancer</p>
+              </div>
+              <hr class="speaker-divider-sg">
+              <div class="speaker-body-sg">
+                <h5 class="bio-heading-sg">Biography</h5>
+                <p class="speaker-bio-sg">
+                  A seasoned Software Engineering Leader with over two decades of experience, Vamsi Krishna Katakam
+                  specializes in building and scaling planet-scale, cloud-native platforms. Throughout a distinguished
+                  career featuring senior technical roles at tech giants like Google and Microsoft, he has demonstrated
+                  a proven track record in architecting enterprise-grade data security, governance, and compliance
+                  solutions. Known for his expertise in high-performance system design ranging from Data Loss
+                  Prevention to massive cloud directory platforms. Vamsi combines deep technical acumen with a passion
+                  for leading cross-functional teams to deliver highly reliable, high-impact production systems.
+                </p>
+                <br>
+                <p class="speaker-bio-sg">
+                  Driven by a commitment to engineering excellence, Vamsi is also deeply passionate about bridging the
+                  gap between academia and industry. Leveraging his extensive corporate experience, he has transitioned
+                  into impactful roles like Professor of Practice, where he consults for faculty and mentors the next
+                  generation of engineers. By designing industry-aligned training programs in cutting-edge fields like
+                  ML and AI, he effectively translates real-world engineering standards into academic frameworks,
+                  ensuring students are equipped with the production-ready best practices required by today's top-tier
+                  tech organizations.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="container-fluid">
+          <div class="d-flex justify-content-center align-items-center mt-5 mb-2">
+          <img src="./assets/27/Agentic_AI_Poster.jpeg"
+             alt="Footer Image"
+             class="img-fluid centered-poster">
+         </div>
+         </div>
+          <!-- Pre-Conference Workshop Invitation Card -->
+          <div class="invitation-card-sg shadow bg-white">
+            <div class="invitation-image-left">
+              <a href="./assets/27/invitation.jpeg" target="_blank" title="Click to view full invitation flyer">
+                <img src="./assets/27/invitation.jpeg" alt="Pre-Conference Workshop Invitation"
+                  class="invitation-img-left">
+              </a>
+            </div>
+            <div class="invitation-body-simple">
+              <p class="invitation-title">📢 Invitation to the Pre-Conference Workshop</p>
+
+              <p class="invitation-text">Dear All,</p>
+
+              <p class="invitation-text">Greetings from the Presidency School of Information Science!</p>
+
+              <p class="invitation-text">
+                The Presidency School of Information Science, in association with Vallurupalli Nageswara Rao Vignana
+                Jyothi Institute of Engineering and Technology (VNR VJIET), Hyderabad, and the University of North
+                Texas, College of Information, USA, cordially invites you to attend the Pre-Conference Workshop on:
+              </p>
+
+              <p class="invitation-topic">📊 Data-Driven Decision-Making in Business</p>
+
+              <p class="invitation-text">
+                Organised as part of the 8th International Conference on Advances in Computer Engineering and
+                Communication Systems (ICACECS 2027).
+              </p>
+
+              <p class="invitation-section-lead">🎙️ Session Speakers:</p>
+
+              <p class="invitation-speaker">
+                Dr. R. Mahalakshmi<br>
+                Professor & Associate Dean, School of Information Science, Presidency University
+              </p>
+
+              <p class="invitation-speaker">
+                Ms. K. Lekhya Sree<br>
+                Assistant Professor Grade-I, School of Information Science, Presidency University
+              </p>
+
+              <p class="invitation-text">
+                📅 Date: 05 August 2027 (Thursday)<br>
+                🕙 Time: 10:00 AM – 12:00 PM (IST)<br>
+                💻 Mode: Online
+              </p>
+
+              <p class="invitation-text">
+                🔗 Microsoft Teams Meeting Link:<br>
+                <a href="https://teams.microsoft.com/meet/422548173013681?p=FqPYaAa5bgBhEApw75" target="_blank"
+                  class="invitation-link">https://teams.microsoft.com/meet/422548173013681?p=FqPYaAa5bgBhEApw75</a>
+              </p>
+
+              <p class="invitation-text">
+                We invite all faculty members, researchers, and students to participate in this insightful session and
+                gain valuable knowledge on data-driven business decision-making.
+              </p>
+
+              <p class="invitation-text" style="font-weight: 600; margin-bottom: 0;">We look forward to your active
+                participation.</p>
+            </div>
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="registration" class="content-section">
+
+      <div class="col col-sm ml-5 mr-5 mt-5">
+        <!-- Registered Authors PID Container -->
+        <div class="pid-container">
+          <div class="pid-header">
+            <h3 class="pid-title">List of Authors Registered for the Conference</h3>
+            <p class="pid-subtitle">Registered Paper IDs (PIDs)</p>
+          </div>
+          <div class="pid-grid">
+            <div class="pid-badge" data-pid="9">9</div>
+            <div class="pid-badge" data-pid="98">98</div>
+            <div class="pid-badge" data-pid="115">115</div>
+            <div class="pid-badge" data-pid="245">245</div>
+            <div class="pid-badge" data-pid="396">396</div>
+            <div class="pid-badge" data-pid="448">448</div>
+            <div class="pid-badge" data-pid="460">460</div>
+            <div class="pid-badge" data-pid="478">478</div>
+            <div class="pid-badge" data-pid="479">479</div>
+            <div class="pid-badge" data-pid="482">482</div>
+            <div class="pid-badge" data-pid="535">535</div>
+            <div class="pid-badge" data-pid="581">581</div>
+            <div class="pid-badge" data-pid="619">619</div>
+            <div class="pid-badge" data-pid="638">638</div>
+            <div class="pid-badge" data-pid="645">645</div>
+            <div class="pid-badge" data-pid="774">774</div>
+            <div class="pid-badge" data-pid="833">833</div>
+            <div class="pid-badge" data-pid="886">886</div>
+            <div class="pid-badge" data-pid="925">925</div>
+            <div class="pid-badge" data-pid="928">928</div>
+            <div class="pid-badge" data-pid="957">957</div>
+            <div class="pid-badge" data-pid="988">988</div>
+            <div class="pid-badge" data-pid="1011">1011</div>
+            <div class="pid-badge" data-pid="1020">1020</div>
+            <div class="pid-badge" data-pid="1073">1073</div>
+            <div class="pid-badge" data-pid="1102">1102</div>
+            <div class="pid-badge" data-pid="1146">1146</div>
+            <div class="pid-badge" data-pid="1149">1149</div>
+            <div class="pid-badge" data-pid="1159">1159</div>
+            <div class="pid-badge" data-pid="1170">1170</div>
+            <div class="pid-badge" data-pid="1172">1172</div>
+            <div class="pid-badge" data-pid="1175">1175</div>
+            <div class="pid-badge" data-pid="1227">1227</div>
+            <div class="pid-badge" data-pid="1233">1233</div>
+            <div class="pid-badge" data-pid="1346">1346</div>
+            <div class="pid-badge" data-pid="1417">1417</div>
+            <div class="pid-badge" data-pid="1426">1426</div>
+            <div class="pid-badge" data-pid="1488">1488</div>
+            <div class="pid-badge" data-pid="1492">1492</div>
+            <div class="pid-badge" data-pid="1493">1493</div>
+            <div class="pid-badge" data-pid="1541">1541</div>
+            <div class="pid-badge" data-pid="1571">1571</div>
+            <div class="pid-badge" data-pid="1622">1622</div>
+            <div class="pid-badge" data-pid="1630">1630</div>
+            <div class="pid-badge" data-pid="1632">1632</div>
+            <div class="pid-badge" data-pid="1637">1637</div>
+            <div class="pid-badge" data-pid="1648">1648</div>
+            <div class="pid-badge" data-pid="1651">1651</div>
+            <div class="pid-badge" data-pid="1665">1665</div>
+            <div class="pid-badge" data-pid="1666">1666</div>
+            <div class="pid-badge" data-pid="1670">1670</div>
+            <div class="pid-badge" data-pid="1671">1671</div>
+            <div class="pid-badge" data-pid="1673">1673</div>
+            <div class="pid-badge" data-pid="1690">1690</div>
+            <div class="pid-badge" data-pid="1707">1707</div>
+            <div class="pid-badge" data-pid="1725">1725</div>
+            <div class="pid-badge" data-pid="1763">1763</div>
+            <div class="pid-badge" data-pid="1764">1764</div>
+            <div class="pid-badge" data-pid="1765">1765</div>
+            <div class="pid-badge" data-pid="1768">1768</div>
+            <div class="pid-badge" data-pid="1798">1798</div>
+            <div class="pid-badge" data-pid="1801">1801</div>
+            <div class="pid-badge" data-pid="1830">1830</div>
+            <div class="pid-badge" data-pid="1833">1833</div>
+            <div class="pid-badge" data-pid="1841">1841</div>
+            <div class="pid-badge" data-pid="1845">1845</div>
+            <div class="pid-badge" data-pid="1847">1847</div>
+            <div class="pid-badge" data-pid="1850">1850</div>
+            <div class="pid-badge" data-pid="1851">1851</div>
+            <div class="pid-badge" data-pid="1852">1852</div>
+            <div class="pid-badge" data-pid="1855">1855</div>
+            <div class="pid-badge" data-pid="1857">1857</div>
+            <div class="pid-badge" data-pid="1864">1864</div>
+            <div class="pid-badge" data-pid="1865">1865</div>
+            <div class="pid-badge" data-pid="1866">1866</div>
+            <div class="pid-badge" data-pid="1867">1867</div>
+            <div class="pid-badge" data-pid="1868">1868</div>
+            <div class="pid-badge" data-pid="1870">1870</div>
+            <div class="pid-badge" data-pid="1874">1874</div>
+            <div class="pid-badge" data-pid="1875">1875</div>
+          </div>
+        </div>
+
+        <h3 class="text-center border-bottom mb-4">TERMS & CONDITIONS</h3>
+
+        <ul class="mb-3">
+          <li>All registrations should be made ONLINE only.</li>
+          <li>No part-payment is entertained.</li>
+          <li>Registered and presented papers ONLY are entitled for inclusion in the conference proceedings.</li>
+          <li><a href="./assets/27/Final CRC Check List.pdf" target="_blank" rel="noopener noreferrer">Final CRC Check
+              List</a></li>
+        </ul>
+
+        <p class="submission-warning" style="color: red; font-size: 1.4rem; text-align: center; margin-top: 0.5rem;">
+          <strong>**Authors are requested to submit the final CRC solely in LaTeX format. Submissions in other formats
+            will not be considered.**</strong>
+        </p>
+        <p class="submission-links">
+          <strong>Before submission of final CRC, Please go through<br />
+            <a href="https://www.springer.com/gp/authors-editors/editors/publishing-ethics-for-journals/4176"
+              target="_blank">Springer publication ethics and guidelines.</a><br />
+            <a href="./assets/shared/Springer_Guidelines_for_Authors_of_Proceedings.pdf">Springer Proceedings
+              Guidelines for Authors</a></strong>
+        </p>
+
+        <p class="submission-links">
+          <strong><a href="./assets/shared/LaTex+Package.zip" target="_blank"
+              style="text-decoration: underline;">LaTeX Template</a></strong>
+        </p>
+
+        <p class="template-links">
+          <a href="https://www.springer.com/us/authors-editors/conference-proceedings/conference-proceedings-guidelines"
+            target="_blank">
+            You can also download templates from Springer Website
+          </a>
+        </p>
+        <ul class="template-links-list">
+          <li><a href="https://forms.gle/aTnys82kDdTrRyhr5" target="_blank" rel="noopener noreferrer"
+              style="text-decoration: underline; font-size: inherit;">ICACECS-2027 Registration Form</a></li>
+        </ul>
+
+        <h3 class="text-center border-bottom mb-3">Registration Fee</h3>
+
+        <table class="table table-striped fees-table">
+          <thead>
+            <tr>
+              <th style="background-color:black; color: #fff;">Participant/Authors</th>
+              <th style="background-color:black; color: #fff;">Registration Fees</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Academician / Faculties</td>
+              <td><strong>Rs. 10000/-</strong></td>
+            </tr>
+            <tr>
+              <td>Students/Research scholars/CSI Members</td>
+              <td><strong>Rs. 9000/-</strong></td>
+            </tr>
+            <tr>
+              <td>Author from industry</td>
+              <td><strong>Rs. 12000/-</strong></td>
+            </tr>
+            <tr>
+              <td>Foreign Author</td>
+              <td><strong>$150 USD</strong></td>
+            </tr>
+            <tr>
+              <td>Workshop Registration/Conference Attendees</td>
+              <td><strong>Rs. 500/-</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="promo-highlight text-center mt-3">
+          Early Bird Registration: Get ₹1000/- off for Indian Authors and $15 USD off for Foreign Authors. Offer valid
+          till July 19th 2027.
+        </p>
+
+        <h4 class="text-center mt-4">Number of pages are limited to 10 pages, each additional page will be charged Rs
+          1000/-</h4>
+        <div>
+          <p class="text-center" id="fee-waivers-note"
+            style="color: red; font-size: 20px; font-weight: bold; font-family: sans-serif;">
+
+            Details of fee waivers for Foreign Authors are given below.
+          </p>
+
+          <p>
+
+            <b>International Author Incentive:</b><br>
+            Manuscripts submitted with contributing authors affiliated with international institutions will receive a
+            registration <b>fee waiver of $40</b> as a token of encouragement for global research collaboration
+          </p>
+
+          <p>
+            <b>Incentive for International Submissions:</b><br>
+            Manuscripts of pure international origin with all contributing authors affiliated exclusively with
+            international institutions will be eligible for a registration <b>fee waiver of $50</b> as part of our
+            effort to promote and support global research collaboration.
+          </p>
+        </div>
+
+
+
+        <h3 class=" border-bottom mt-4"><span class="text-danger"><strong>Cancellations and Refunds</strong></span></h3>
+
+        <ul class="mt-3">
+          <li>Once registered, cancellation or refund is not entertained.</li>
+        </ul>
+      </div>
+
+    </section>
+    <!-- Sections for Committees -->
+    <section id="chief-patrons" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">CHIEF PATRONS</h3>
+          <ul>
+            <li>Sri. D. Suresh Babu, President, Vignana Jyothi Society, Hyderabad, India</li>
+            <li>Sri. Durga Prasad Kode, General Secretary, Vignana Jyothi Society, Hyderabad, India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="patrons" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">PATRONS</h3>
+          <ul>
+            <li>Dr. B. Chennakesava Rao, Principal, VNRVJIET, Hyderabad, India</li>
+            <li>Dr. Y. Srinivas Rao, Director-Research &amp; Development, VNRVJIET, Hyderabad, India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="convenor" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">CONVENOR</h3>
+          <ul>
+            <li>Dr. Bolneni Venkata Kiranmayee, VNRVJIET, Hyderabad, India</li>
+            <li>Dr. Ting Xiao, University of North Texas, USA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="co-convenor" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">CO-CONVENOR</h3>
+          <ul>
+            <li>Dr. Sabbineni Nagini, VNRVJIET, Hyderabad, India</li>
+            <li>Dr. Pretom Roy, University of North Texas, USA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="organizing-chair" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">ORGANIZING CHAIR</h3>
+          <ul>
+            <li>Dr V Baby, Head Department of CSE, VNRVJIET</li>
+            <li>Dr. Sahara Ali, University of North Texas, USA</li>
+            <li>Dr. R. Mahalakshmi, Professor & Associate Dean - School of Information Science, Presidency University, Bengaluru, India</li>
+            <li>Dr. Renukadevi M, Head of the Department PG - School of Information Science, Presidency University, Bengaluru, India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="programme-chair" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">PROGRAMME CHAIR(S)</h3>
+          <ul>
+            <li>Dr. N Sandeep Chaitanya, Assistant Professor in Department of CSE, VNRVJIET, Hyderabad, India</li>
+            <li>Dr. P Tejaswi, Assistant Professor in Department of CSE, VNRVJIET, Hyderabad, India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="programme-co-chair" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">PROGRAMME CO-CHAIR(S)</h3>
+          <ul>
+            <li>Dr. M Ravikanth, Senior Assistant Professor in Department of CSE, VNRVJIET, Hyderabad, India</li>
+            <li>Dr. P Bharath Kumar Chowdary, Assistant Professor in Department of CSE, VNRVJIET, Hyderabad, India</li>
+            <li>Dr. Tozammel Hossain, Assistant Professor, University of North Texas, USA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="honorary-chair" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">HONORARY CHAIR</h3>
+          <ul>
+            <li>Prof. Lakhmi C. Jain, University of Technology Sydney, Australia &amp; Founder KES International,
+              Australia</li>
+            <li>Prof. Valentina E. Balas Senior Member IEEE, AurelVlaicu, University of Arad, Romania</li>
+            <li>Dr. A. Govardhan Professor &amp; Vice Chancellor, Rajiv Gandhi University of Knowledge Technologies
+              (RGUKT), Basar, Telangana, India</li>
+            <li>Prof. Roumiana Kountcheva, Vice President of TK Engineering, Sofia, Bulgaria</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="general-chair" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">GENERAL CHAIR</h3>
+          <ul>
+            <li>Dr. Swagatam Das, Professor, Indian Statistical Institute, Kolkata, India</li>
+            <li>Dr Roman Sankrik, Head of AI labs, Tomas Bata University, Czech Republic</li>
+            <li>Dr. Sharad Sharma, Sinha Endowed Professor in Data Science, University of North Texas, USA</li>
+            <li>Dr. Junhua Ding, Reinburg Endowed Professor, Chair of Data Science Department, University of North Texas, USA </li>
+            <li>Dr. Myneni Madhu Bala, VNRVJIET, Hyderabad, India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="general-co-chair" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">GENERAL CO-CHAIR</h3>
+          <ul>
+            <li>Dr Nayeem Hanum, University of MARA, Malaysia </li>
+            <li>Dr. Haihua Chen, University of North Texas, USA</li>
+            <li>Dr. Anasuya Sesha Roopa Devi Bhima Professor, Conestoga College Institute of Technology &amp; Advanced
+              Learning, Canada</li>
+            <li>Dr. Redrowthu Vijaya Saraswathi, VNRVJIET, Hyderabad, India</li>
+            <li>Dr. Nekkanti Venkata Sailaja, VNRVJIET, Hyderabad, India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="editorial-board" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">EDITORIAL BOARD</h3>
+          <ul>
+            <li>Dr. A Brahmananda Reddy, Associate Professor, Department of CSE, VNRVJIET, Hyderabad, Telangana, India
+            </li>
+            <li>Dr Yu-Chen Hu, Professor, Department of Computer Science, Tunghai University</li>
+            <li>Dr. N Sandeep Chaitanya, Assistant Professor in Department of CSE, VNRVJIET, Hyderabad, Telangana, India
+            </li>
+            <li>Dr. Tejaswi Potluri, Assistant Professor in Department of CSE, VNRVJIET, Hyderabad, Telangana, India
+            </li>
+            <li>Dr Vinod Kumar Shukla, Associate Professor, Department of Information Technology, Amity University
+              Dubai, United Arab Emirates</li>
+            <li>Dr. K. Srujan Raju, Professor, HoD-CSE &amp; Dean (R&amp;D), CMR Technical Campus, Hyderabad, Telangana,
+              India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="international-advisory-committee" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">INTERNATIONAL ADVISORY COMMITTEE</h3>
+          <ul>
+            <li>Dr. Margarita N. Favorskaya, Siberian State Aerospace University of Science and Technology, Russian
+              Federation</li>
+            <li>Dr. Sharad Sharma, Sinha Endowed Professor in Data Science, University of North Texas, USA</li>
+            <li>Dr. Junhua Ding, Reinburg Endowed Professor in Data Science, University of North Texas, USA</li>
+            <li>Dr. Haihua Chen, Assistant Professor, University of North Texas, USA</li>
+            <li>Dr. Tozammel Hossain, Assistant Professor, University of North Texas, USA</li>
+            <li>Professor Antonio Paes, Professor, University of Texas at Dallas, USA</li>
+            <li>Dr. Celso Jorge Boas, Associate Professor, Federal University of Sao Carlos, USA</li>
+            <li>Mr Prasad Gandham, Principal Manager, Microsoft, Salt Lake City, USA</li>
+            <li>Dr. Pawan Jain, Virginia Commonwealth University, USA</li>
+            <li>Dr Nitin Naik, Aston University Birmingham, UK</li>
+            <li>Dr. Dharam Singh Jat, Namibia University of Science and Technology, Namibia</li>
+            <li>Dr. Bharti Motwani, University of Maryland, USA</li>
+            <li>Dr.T.Rama Krishna, Research Scientist, Molecular Diagnostic Research Laboratory, Center for Sensory
+              Neuroscience, Omaha, NE 68010, USA</li>
+            <li>Mr T Tej Kamal, Head of Research Perigord Data Solutions, Ireland</li>
+            <li>Prof. Ganga Raju Gadda, Brain Pool Professor, Chung-Ang University, South Korea</li>
+            <li>Prof. Valentina. E. Balas Senior Member IEEE, AurelVlaicu, University of Arad, Romania</li>
+            <li>Dr. Sivaram Rajeyyagari, College of Computing and Information Technology, Shaqra University, Saudi
+              Arabia</li>
+            <li>Dr. P.N Suganta, Nanyang Technological University, Singapore</li>
+            <li>Prof. Roman Senkerik, Head of the evolutionary computing research group, Czechia</li>
+            <li>Dr. Yu-Chen Hu, Professor, Tunghai University, Taiwan</li>
+            <li>Dr. Raghava Rao Mukkamala, CBDA, CBS, Denmark</li>
+            <li>Dr. Naresh Kshetri, School of Business &amp; Technology, Emporia State University, Emporia, Kansas, USA
+            </li>
+            <li>Dr. Rajasekaran S, University of Technology and Applied Sciences, Ibri, Al Dhahira, Sultanate of Oman
+            </li>
+            <li>Mr Vamsi Krishna, N Master principle Cloud Architect, Ardor IT Systems LLC Client Services, USA</li>
+            <li>Mr Kiran P, Sr Manager Entyerprise Architecture ALTRIA Client Services USA</li>
+            <li>Dr. Mustafa Mohammed, University of Illinois at Chicago, USA</li>
+            <li>Mr Akhil Dandamudi, Data Scientist, Kalven Technologies Inc.</li>
+            <li>Mr. Abhishek Shukla, Professor, Syracuse University, USA</li>
+            <li>Dr Manisha Guduri Professor, Lawrence Technological University, USA</li>
+            <li>Dr. Sharad Sharma, Sinha Endowed Professor in Data Science, University of North Texas, USA</li>
+            <li>Dr. Junhua Ding, Reinburg Endowed Professor in Data Science, University of North Texas, USA</li>
+            <li>Dr. Haihua Chen, Assistant Professor, University of North Texas, USA</li>
+            <li>Mr. Kiran Kumar Kakkireni, Chief Technology Officer (CTO), Information Technology, Northwestern
+              Polytechnic University, California, USA</li>
+            <li>Mr. Srinikhil Chakilam, Senior Software Engineer, Mastercard, St. Louis, MO, USA</li>
+            <li>Mr. Avinash Khanderi, Senior Member of Technical Staff, Salesforce, California, USA</li>
+            <li>Mr. Avinash Yeluri, Senior Cloud Infrastructure Architect, Amazon, Austin, TX, USA</li>
+            <li>Mr. Nallappagari Venkatarami Reddy, Workday Partner Certified Analytics Solution Architect, Oakland
+              Consulting Group Inc., USA</li>
+            <li>Dr. Srinivas Goud Thadakapally, Senior Software Engineer / Assistant Vice President, U.S. Bancorp,
+              Minneapolis, Minnesota, USA</li>
+            <li>Mr. Rama Sanjeeva Reddy Vanipenta, Senior Oracle Technical Lead &amp; AI Solutions Architect, Averon
+              Services Inc., Edison, NJ, USA</li>
+            <li>Mr. Sai Raghu Ram Gummadidala, Senior Network and Security Engineering Lead, iSolve Technology Inc.,
+              Herndon, VA, USA</li>
+            <li>Mr. Vidyasagar Palla, Senior Security Consultant - Cryptography &amp; PKI Lead, Ernst &amp; Young (EY),
+              Dallas, TX, USA</li>
+            <li>Ms. Madhulika Gajjala, Workday Enterprise Architect / Workday Consultant, Tek Excel Inc., Elgin,
+              Illinois, USA</li>
+            <li>Mr. Bijal Lalitkumar Dave, Full Stack Lead, Istream Solutions, USA</li>
+            <li>Ms. Sukruthi Reddy Sangannanagari, Senior Quality Assurance Specialist and Full Stack Developer, FM
+              Global, USA</li>
+            <li>Mr. Rajesh Karvannan, Senior Specialist Engineer, Global Logic Worldwide Holdings - A Hitachi Group
+              Company, USA</li>
+            <li>Mr. Srikant Sudha Panda, Senior Technical PM, Microsoft, USA</li>
+            <li>Mr. Murugan Ambalakannu, Director Consulting Services, CGI, USA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="national-advisory-committee" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">NATIONAL ADVISORY COMMITTEE</h3>
+          <ul>
+            <li>Dr. Y. Raghubabu Reddy, Associate Professor, Head, Software Engineering Research Center, IIIT Hyderabad,
+              India</li>
+            <li>Dr. A.Arockiarajan, Professor, IIT Madras, India</li>
+            <li>Dr. Naresh Babu Muppalaneni, Associate Professor, IIITDM Kurnool, India</li>
+            <li>Dr. G. Mallikarjuna Rao, Scientist, RCI, DRDO, Hyderabad, India</li>
+            <li>Dr. S. Pandian, Ex-Director, Satish Dhawan Space Centre SHAR, India</li>
+            <li>Dr Singam Jayanthu, Former Scientist, CMRI &amp; NIRM, India</li>
+            <li>Dr. Ramakrishnan Swaminathan, Professor, IIT Madras, India</li>
+            <li>Dr.A.Chandra Sekhara Rao, Associate Professor, IIT Dhanbad, India</li>
+            <li>Dr. Gunasekaran Raja, Professor, Anna University, Chennai, India</li>
+            <li>Dr.Rajendra Boopathy Sadayan, Emeritus Professor, Anna University, Chennai, India</li>
+            <li>Dr. Pilli Emmanuel Subhakar, Professor, MNIT, Jaipur, India</li>
+            <li>Dr. Saroj Biswas, Professor, NIT, Silchar, India</li>
+            <li>Prof. Annappa B., Professor, National Institute of Technology Karnataka Surathkal, India</li>
+            <li>Dr Chandrasekaran K., Professor, National Institute of Technology Karnataka, Surathkal, India</li>
+            <li>Prof. S. Vasundra, Professor, JNTUA College of Engineering, India</li>
+            <li>Dr. Aswani Kumar, Professor, VIT, Vellore, India</li>
+            <li>Dr. T.V Rajini Kanth, Professor, SNSIT, Hyderabad, India</li>
+            <li>Dr Supreethi K P, Professor, JNTUCEH, Hyderabad, India</li>
+            <li>Dr Maheswara Rao Valluri, Founder and Cryptologist, QuinfoSystems, Hyderabad, India</li>
+            <li>Dr Sriram Birudavolu, Cyber Security, Centre of Excellence, Data Security Council of India</li>
+            <li>Dr. K. Rajakumar, Professor, VIT, Vellore, India</li>
+            <li>Shri Raju L Kanchibhotla, Logicdesigners P Ltd, and Treasurer CSI, India</li>
+            <li>Dr. N. J. Rajaram, Ex-Charman, CSI, India</li>
+            <li>Dr. Atul Negi, Professor, Chairman, IEEE Hyderabad Section, University of Hyderabad, India</li>
+            <li>Sri. Riyaz Syed, Founder and Chief Scientific officer, JHUB Incubator, JNTUH, India</li>
+            <li>Dr T M Balakrishnan Nair, Scientist-G &amp; Group Director, OMARS, Indian National Centre for Ocean
+              Information Services, India</li>
+            <li>Dr. M. Venkatesan, Professor, NIT, Puducherry, India</li>
+            <li>Dr. U. Srinivasulu Reddy, Professor, NIT Tiruchirapally, India</li>
+            <li>Dr V. Kamakshi Prasad, Senior Professor, JNTUH, Hyderabad, India</li>
+            <li>Dr.D.Vasumathi, Professor and Director of Foreign Relations, JNTUCEH, Hyderabad, India</li>
+            <li>Dr A. Suresh Babu, JNTUA, Anantapuram, India</li>
+            <li>Dr B. Vishnegfu Vardhan, JNTUHCEM, Manthani, India</li>
+            <li>Dr C Shoba Bindhu, JNTUA, Anantapuramu, India</li>
+            <li>Dr. V.A Narayana, Professor, CMRCET, Hyderabad, India</li>
+            <li>Dr. K Vijaya Kumar, Professor and Principal, TRR College of Technology, Hyderabad, India</li>
+            <li>Dr. R. Sravanth Kumar, Professor, Anurag University</li>
+            <li>Dr. P. Vijaya Pal Reddy, Professor and Principal, KMCE, Hyderabad, India</li>
+            <li>Dr. Thilak Vadicherla, Indian Patent Office, Chennai, India</li>
+            <li>Dr.A.P. Siva Kumar, Professor, JNTUA, Anantapuramu, India</li>
+            <li>Sri. Anil Sukheja, Scientist E, ISRO Ahmadabad, India</li>
+            <li>Dr A.V.Krishna Prasad, MVSR Engineering College, Hyderabad, India</li>
+            <li>Dr J Chattopadyay, DRDO, Hyderabad, India</li>
+            <li>Dr Lakshman K, Director Incharge, MIELIT, MietY, India</li>
+            <li>Dr. Mahalaxmi R, Professor, Associate Dean, Presidency University, Benguluru, India</li>
+            <li>Dr. Renuka Devi M, Professor, HOD (PG), Presidency University, Benguluru, India</li>
+            <li>Dr. Vetrimani Ellangovan, Assistant Professor-Senior scale, HOD (UG), Presidency University, Benguluru,
+              India</li>
+            <li>Dr R B V Subraamanyam, Professor, NIT, Warangal, India</li>
+            <li>Mr Deepal Gadia, Chairman and Managing Director, Sunrise CSP India</li>
+            <li>Mr Peeyush Gupta, Real Time Information Specialist, National Mission for Clean Ganga (NMCG), Department
+              of Water Resources, River Development &amp; Ganga Rejuvenation, Ministry of Jal Shakti, India</li>
+            <li>Dr. Bheema Lingeswar Reddy, Manager for IP &amp; Technology Transfer, AICTE Innovation Cell for the SCRO
+              (AP &amp; Telangana) region, India</li>
+            <li>Mr Sandeep Kumar Gudupati, Director, ArthaByte, India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="technical-committee" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom fw-bold">TECHNICAL COMMITTEE</h3>
+          <ul>
+            <li>Dr. Xin Wang, University of North Texas, USA</li>
+            <li>Dr. Clifford Whitworth, University of North Texas, USA</li>
+            <li>Dr. Margarita N. Favorskaya, Professor, Siberian State Aerospace University of Science and Technology,
+              Russian Federation</li>
+            <li>Dr Maracris M. Lappay, Professor, Technological University of the Philippines-Taguig, Philippines</li>
+            <li>Dr. Atul Negi, Professor, Chairman, IEEE Hyderabad Section, School of Compute and Information Science,
+              University of Hyderabad, India</li>
+            <li>Dr.Rakesh Matam, Professor, IIIT Guwahati, India</li>
+            <li>Dr.Venkanna U, Professor, IIIT Nayaraipur, India</li>
+            <li>Dr Baisakhi Chakraborty, Professor, NIT, Durgapur, India</li>
+            <li>Dr. E. Suresh Babu, Professor, National Institute of Technology Warangal, Telangana, India</li>
+            <li>Dr. Earnest Paul Ijjina, Professor, National Institute of Technology Warangal, India</li>
+            <li>Dr S Suresh Kumar, Associate Professor &amp; Head Dept of IT, JNTU Jagityal, India</li>
+            <li>Dr.K. Jairam Naik, Professor, NIT, Raipur, India</li>
+            <li>Dr K Ramesh, Professor, NIT Warangal, India</li>
+            <li>Dr S Ramachandram, Retd Vice Chancellor, Osmania University, Hyderabad, India</li>
+            <li>Dr Supreethi K P, Professor, JNTUCEH, Hyderabad, India</li>
+            <li>Dr. B V Ram Naresh Yadav, Professor &amp; Vice Principal, UCEW, JNTUH, India</li>
+            <li>Dr. Ravichander Janapati, Professor, SR University, Warangal, India</li>
+            <li>Dr.M. A Hameed, Professor, Osmania University, India</li>
+            <li>Dr. P. Venkateswara Rao, Associate Professor, KLUH, Hyderabad, India</li>
+            <li>Dr. DB Jagannada Rao, Associate Professor, Malla Reddy University, Hyderabad, India</li>
+            <li>Dr Subodh Srivatsava, Assistant Professor, NIT Patna, India</li>
+            <li>Dr. Hemant Kasturiwale, Professor &amp; Head of Department of Electronics and Computer Science, Thakur
+              College of Engineering and Technology, Mumbai, India</li>
+            <li>Dr. Rajkumar S, Professor, VIT, Vellore, India</li>
+            <li>Dr. Sriparna Saha, Associate Professor, Indian Institute of Technology, Patna, India</li>
+            <li>Dr. M.Srinivas, Assistant Professor, Department of CSE, National Institute of Technology, Warangal,
+              India</li>
+            <li>Dr. Noor Mahammad Sk, Assistant Professor, IIITD&amp;M Kancheepuram, Chennai, India</li>
+            <li>Dr. G. Padmavathi, Associate Professor, CR Rao AIMSCS, Hyderabad, India</li>
+            <li>Dr. Pilli Emmanuel Subhakar, Professor, MNIT, Jaipur, India</li>
+            <li>Dr. Saroj Biswas, Professor, NIT, Silchar, India</li>
+            <li>Dr. Aswani Kumar, Professor, VIT, Vellore, India</li>
+            <li>Dr AP Shiva Kumar, Professor, JNTUA, Anathapuramu, India</li>
+            <li>Dr A Suresh Babu, Professor, JNTUA, Anathapuramu, India</li>
+            <li>Dr U Srinivasulu Reddy, Associate Professor, NIT Trichy, India</li>
+            <li>Dr B Eswar Reddy, Professor, JNTUA, Anathapuramu, India</li>
+            <li>Dr K Venkateshwar Rao, Associate Professor, KLU, Hyderabad, India</li>
+            <li>Dr K F Bharathi, Professor, JNTUA, Anathapuramu, India</li>
+            <li>Dr K Srinivas Reddy, Professor, VIT Amaravathi, India</li>
+            <li>Dr M Srinivas, Professor, NIT Warangal, India</li>
+            <li>Dr Sk Ali BITS, Professor, Hyderabad, India</li>
+            <li>Dr Sk Aziz Ali, Professor, BITS, Hyderabad, India</li>
+            <li>Dr P Premchand, Retd Professor, OU, Hyderabad, India</li>
+            <li>Dr Rajeev Srivathsav, Professor, BHU, Varanasi, India</li>
+            <li>Dr B Vishnu Vardhan, Professor, JNTUH, Hyderabad, India</li>
+            <li>Dr. T.V Rajini Kanth, Professor in CSE &amp; Dean R&amp;D, SNSIT, Hyderabad, India</li>
+            <li>Dr Maheswara Rao Valluri, Founder and Cryptologist, QuinfoSystems, Hyderabad</li>
+            <li>Mr. T. Sharath Babu, Treasurer, CSI, Hyderabad, India</li>
+            <li>Dr. A.V. Krishna Prasad, Chair, CSI Hyderabad Chapter, India</li>
+            <li>Mr Raju K, Ex Chair, CSI Hyderabad Chapter, India</li>
+            <li>Dr. Divyashree D, Assistant Professor, Presidency University, Benguluru, India</li>
+            <li>Dr. Sivabalaselvamani, Associate Professor, Presidency University, Benguluru, India</li>
+            <li>Dr. C Komalavalli, Professor, Presidency University, Benguluru, India</li>
+            <li>Dr Sriram Birudavolu, Cyber Security Analyst, Data Security Council of India</li>
+            <li>Dr. G.S Ramesh, HoD in CSE, TTWRDCN, Nagarkarnool, Telangana, India</li>
+            <li>Mrs A Nandini, Team Leader, UBS Pvt Ltd</li>
+            <li>Mr Prasanta Kumar Sahoo, Senior Engineer, TCS, Hyderabad, India</li>
+            <li>Mr S Yahwanth, Project Leader, ISpace Pvt Ltd, India</li>
+            <li>Dr. Rico S. Santos, Professor, Technological University of the Philippines-Taguig, Philippines</li>
+            <li>Mrs T Geethika, Senior Software Developer, LTI, India</li>
+            <li>Dr. Annavarapu Chandra Sekhar Rao, Professor, IIT Dhanbad, India</li>
+            <li>Dr V Ramesh, Professor, Tezpur University, Assam, India</li>
+            <li>Mr Surender K, Project Consultant, Deloitte Global, Hyderabad, India</li>
+            <li>Mr G Uppendar, Technology Lead, Broadridge Financial Solutions India Pvt Ltd, Hyderabad, India</li>
+            <li>Sri. Riyaz Syed, Founder and Chief Scientific officer, JHUB Incubator, JNTUH, India</li>
+            <li>Mr G Raj Kumar, Dy DSP, CDTI, Hyderabad, India</li>
+            <li>Dr T M Balakrishnan Nair, Scientist-G &amp; Group Director, OMARS, Indian National Centre for Ocean
+              Information Services, Hyderabad, India</li>
+            <li>Dr. Ilaiah Kavati, Professor, MLRIT, Hyderabad, India</li>
+            <li>Mr Rupesh Mittal, CEO, Cyber Jagrithi, Hyderabad, India</li>
+            <li>Mrs Swathi Nagabhairava, Senior Technical Consultant, Page Solutions, India</li>
+            <li>Dr. B. Sailaja, Principal Scientist, ICAR-IIRR, Hyderabad, India</li>
+            <li>Mr L. Satya Kranti, Technical Architect, WIPRO, Hyderabad, India</li>
+            <li>Mr Vinay Vardhan Edulapally, Software Engineer, Accenture, Hyderabad, India</li>
+            <li>Mr P. Ajay Babu, Project Manager, Phoenix Pvt Ltd, Hyderabad, India</li>
+            <li>Dr. K. Anuradha, Professor, VNRVJIET, Hyderabad, India</li>
+            <li>Dr M Balraju, Professor &amp; Principal, PEC, Hyderabad, India</li>
+            <li>Dr. N Sandhya, Professor, VNRVJIET, Hyderabad, India</li>
+            <li>Dr. Siva Skandha Sanagala, Associate Professor, CMRCET, Hyderabad, India</li>
+            <li>Dr. C. Kiranmai, Professor, VNRVJIET, Hyderabad, India</li>
+            <li>Dr K Srinivas Rao, Professor, Principal, MLRIT, Hyderabad, India</li>
+            <li>Dr K Ramakrishna, Professor, CBIT, Hyderabad, India</li>
+            <li>Dr KL Sowjanya, Associate Professor, GNITS, Hyderabad, India</li>
+            <li>Dr D Sudheer, Associate Professor, VIT Amaravathi, India</li>
+            <li>Dr. G. Ramesh Chandra, Professor, VNRVJIET, Hyderabad, India</li>
+            <li>Dr Gopichand, Professor, MRU, Hyderabad, India</li>
+            <li>Mr I Mohan Raidu, CEO, Informatica India, Hyderabad, India</li>
+            <li>Dr H Balaji, Associate Professor, SNITS, Hyderabad, India</li>
+            <li>Dr M Venu Gopala Chary, Professor, CBIT, Hyderabad, India</li>
+            <li>Dr K Rama Mohan Rao, Professor, VEC, Hyderabad, India</li>
+            <li>Mr Deepak Kumar Lnu, Principal Engineer, Synopsys Inc</li>
+            <li>Mr Utham Kumar Anugula Sethupathy, Technology Lead, Viva, USA</li>
+            <li>Cijin Lonappan Kappani, Principal Technical Program Manager, Walmart Inc, USA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviewers" class="content-section">
+      <div class="row">
+        <div class="col ml-5 mr-5 mt-5">
+          <h3 class="border-bottom">REVIEWER COMMITTEE </h3>
+          <ul>
+            <li>Dr. Sharad Sharma, Sinha Endowed Professor in Data Science, University of North Texas, USA</li>
+            <li>Dr. Junhua Ding, Reinburg Endowed Professor in Data Science, University of North Texas, USA</li>
+            <li>Dr. Haihua Chen, Assistant Professor, University of North Texas, USA</li>
+            <li>Dr. Abdullah Gadi, Jazan University, Saudi Arabia</li>
+            <li>Mr Wonduk Seo, Enhans, South korea</li>
+            <li>Dr. Ting Xiao, University of North Texas, USA</li>
+            <li>Dr. Xin Wang, University of North Texas, USA</li>
+            <li>Dr. Clifford Whitworth, University of North Texas, USA</li>
+            <li>Dr. Yu Shi, Central China Normal University, China</li>
+            <li>Dr. Chunying Wang, Zhengzhou University, China</li>
+            <li>Dr. Shuyi Wang, Tianjing Normal University, China</li>
+            <li>Dr. Mingwei Tang, Nanjing Audit University, China</li>
+            <li>Mr Seetaram Rao Rayarao, JP Morgan, USA</li>
+            <li>Mr Satya Venkata Anusha Dwivedula, Morningstar Inc., USA</li>
+            <li>Dr. Madhusudan Srinivasan, East Carolina University, USA</li>
+            <li>Dr Ranjana S, Anna Adarsh College for Women, Tamil Nadu, India</li>
+            <li>Dr. P. Shabanabi, Sai Rajeswari Institute of Technology, Andhra Pradesh, India</li>
+            <li>Dr. Balaji Ganesan, Hindustan Institute of Technology and Science, Tamil Nadu, India</li>
+            <li>Mr Sathishkumar Thangiah, Hyderabad Institute of Technology and Management, Telangana, India</li>
+            <li>Dr Nuli Namassivaya, MVSR Engineering College, Telangana, India</li>
+            <li>Dr Tushar Satish Waykole, Nutan Maharashtra Institute of Engineering and Technology, Talegaon,
+              Maharashtra, India</li>
+            <li>Dr. Akheel Mohammad, JBIET, Telangana, India</li>
+            <li>Dr Manikandan S, Kongunadu College of Engineering and Technology, Tamil Nadu, India</li>
+            <li>Dr. K. Rohit Kumar, Vignan's Institute Information Technology, Andhra Pradesh, India</li>
+            <li>Dr. Y. Narasimha Reddy, JNTUA, Andhra Pradesh, India</li>
+            <li>Dr Raghavendra Sheddi, Rural Engineering College, Hulkoti, Karnataka, India</li>
+            <li>Dr. S. Srinivasulu Raju, Siddhartha Academy of Higher Education (Deemed to be University), Andhra
+              Pradesh, India</li>
+            <li>Dr. Ch. Sita Kameswari, Keshav Memorial Institute of Technology, Telangana, India</li>
+            <li>Dr Atiya Kazi, FAMT, Maharashtra, India</li>
+            <li>Dr Sachin Digambar Chavhan, Babasaheb Naik College of Engineering Pusad, Maharashtra, India</li>
+            <li>Dr. Arunkumar Madupu, Malla Reddy College of Engineering and Technology, Telangana, India</li>
+            <li>Dr. N. Anju Latha, Associate Professor, PVKK Institute of Technology, Andhra Pradesh, India</li>
+            <li>Dr. A. Ramyashree, Bharathiyar University, Tamil Nadu, India</li>
+            <li>Dr. P. Rajani Kumari, DVR &amp; DR. HS MIC College of Technology, Andhra Pradesh, India</li>
+            <li>Dr. Vutukuru Murali Mohan, Swarna Bharathi Institute of Science and Technology, Telangana, India</li>
+            <li>Dr. Sriman B, Vel Tech Rangarajan Dr. Sagunthala R&amp;D Institute of Science and Technology, Tamil
+              Nadu, India</li>
+            <li>Dr Balakrishnan S, SRM Institute of Science and Technology, Tamil Nadu, India</li>
+            <li>Dr. Santhi Sree Nerella, Matrusri Engineering College, Telangana, India</li>
+            <li>Dr Kishor Tukaram Mane, D. Y. Patil College of Engineering and Technology Kolhapur, Maharashtra, India
+            </li>
+            <li>Dr. Y. David Solomon Raju, St. Mary's Women's Engineering College, Andhra Pradesh, India</li>
+            <li>Dr Kartik Ramesh Patel, K J Somaiya School of Engineering, Somaiya Vidyavihar University, Mumbai,
+              Maharashtra, India</li>
+            <li>Dr Ch. Lenin Babu, S V University, Andhra Pradesh, India</li>
+            <li>Dr. B. Sindhu, Godavari Global University, Andhra Pradesh, India</li>
+            <li>Dr Rajalingam B, Mohamed Sathak Engineering College, Tamil Nadu, India</li>
+            <li>Dr. R. Naveenkumar, Sri Krishna College of Technology, Tamil Nadu, India</li>
+            <li>Dr Kodeeswari K, Kongu Engineering College, Anthiyur, Tamil Nadu, India</li>
+            <li>Dr. S. Usharani, Viswam Engineering College, Andhra Pradesh, India</li>
+            <li>Dr Mohd. Razia Alangir Banu, MJCET, Telangana, India</li>
+            <li>Dr. A. S. Gousia Banu, MJCET, Telangana, India</li>
+            <li>Dr Vaibhav C. Gandhi, MBIT - The Charutar Vidya Mandal University, Gujarat, India</li>
+            <li>Dr. Bazani Shaik, Ramachandra College of Engineering, Andhra Pradesh, India</li>
+            <li>Dr. Jarapala Ramesh Babu, Methodist College of Engineering and Technology, Telangana, India</li>
+            <li>Dr. Sujatha Gaddam, Rise Krishna Sai Prakasam Group of Institutions, Andhra Pradesh, India</li>
+            <li>Dr Jaymin V. Soni, Department of Mathematics, Faculty of Science, Gokul Global University, Sidhpur,
+              Gujarat, India</li>
+            <li>Dr. Potladurty Suresh Babu, Sri Venkateswara College of Engineering, Andhra Pradesh, India</li>
+            <li>Dr. PVN Rajeswari, PBRVITS, Andhra Pradesh, India</li>
+            <li>Dr P. Loganathan, Kongu Engineering College, Erode, Tamil Nadu, India</li>
+            <li>Dr. T. Divya Kumari, JNTUH, Telangana, India</li>
+            <li>Dr. Mekala R, SRM Institute of Science and Technology, Tamil Nadu, India</li>
+            <li>Dr Bhageshwari Ratkal, JNTUH, Telangana, India</li>
+            <li>Dr Sirisha Veluri, Nalla Malla Reddy Engineering College, Telangana, India</li>
+            <li>Dr. Venkateswara Reddy V, PVKKIT Anantapur, Andhra Pradesh, India</li>
+            <li>Dr Ramagiri Praveen Kumar, Chaitanya Deemed to be University, Telangana, India</li>
+            <li>Dr Prasuna Kantamaneni, Vijaya Institute of Technology for Women, Andhra Pradesh, India</li>
+            <li>Dr Vaishali Wangikar, MIT Academy of Engineering, Maharashtra, India</li>
+            <li>Dr. Supriya Sabale, Department of Computer Engineering, MIT Academy of Engineering, Pune, Maharashtra,
+              India</li>
+            <li>Dr Pankaj B. Devre, MIT Academy of Engineering, Pune, Maharashtra, India</li>
+            <li>Dr Khushal Khairnar, MITAOE Alandi, Maharashtra, India</li>
+            <li>Dr. Madhavi Nimkar, MIT Academy of Engineering, Maharashtra, India</li>
+            <li>Dr Shubhangi Kale, MIT Academy of Engineering, Pune, Maharashtra, India</li>
+            <li>Dr. N. Venkateswaran, Jyothishmathi Institute of Technology and Science (Autonomous), Telangana, India
+            </li>
+            <li>Dr. Shaik Rizwan, PBR Visvodaya Institute of Technology &amp; Science, Andhra Pradesh, India</li>
+            <li>Dr. Thulasi Bikku, Amrita Vishwa Vidyapeetham Amaravati, Andhra Pradesh, India</li>
+            <li>Dr. Samyuktha Penta, KG Reddy College of Engineering and Technology, Telangana, India</li>
+            <li>Dr Shaik Muzeer, JNTUK Kakinada, Andhra Pradesh, India</li>
+            <li>Dr. Pranitha Polasani, Jyothishmathi Institute of Technology and Science, Telangana, India</li>
+            <li>Dr. Ayyagari Sri Nagesh, R.V.R. &amp; J.C. College of Engineering, Andhra Pradesh, India</li>
+            <li>Dr. Udaya Kumar Addanki, Anurag University, Telangana, India</li>
+            <li>Dr. Hema Thakumar R Kappali, Ballari Institute of Technology and Management, Karnataka, India</li>
+            <li>Dr. Majeti Srinadh Swamy, Anurag University, Telangana, India</li>
+            <li>Dr. Poli Lokeshwara Reddy, Anurag University, Telangana, India</li>
+            <li>Dr Sandeep Kurundawade, KLE Technological University, Karnataka, India</li>
+            <li>Dr. Anand Pal Singh, GLA University Mathura, Uttar Pradesh, India</li>
+            <li>Dr. Manoj Sakharam Ishi, R C Patel Institute of Technology Shirpur, Maharashtra, India</li>
+            <li>Dr Patlolla Venkat Reddy, Sanjivani University, Maharashtra, India</li>
+            <li>Dr. Gajanan Uttam Patil, HSM'S SSGBCOE&amp;T Bhusawal, Maharashtra, India</li>
+            <li>Dr. Priti Subramanium, Shri Sant Gadge Baba College of Engineering and Technology Bhusawal, Maharashtra,
+              India</li>
+            <li>Dr Supriya Sambhaji Bhagwat, Sanjivani University, Maharashtra, India</li>
+            <li>Dr Sandip Sonawane, R C Patel Institute of Technology Shirpur, Maharashtra, India</li>
+            <li>Dr. Arundhati Nelli, Rajarambapu Institute of Technology Rajaram Nagar Ishwarpur Sangli, Maharashtra,
+              India</li>
+            <li>Dr Sushant Mangasuli, RIT Ishwarpur, Maharashtra, India</li>
+            <li>Dr. D.V. Lalitha, G.Narayanamma Institute of Technology and Science, Telangana, India</li>
+            <li>Dr. Shoban Mude, Narsimha Reddy Engineering College, Telangana, India</li>
+            <li>Dr. Ch. Vijayakumar, ACE Engineering College, Telangana, India</li>
+            <li>Dr. N. Nirmalajyothi, Koneru Lakshamaiah Education Foundation Bowrampet, Telangana, India</li>
+            <li>Dr Kasarapu Ramani, GITAM (Deemed to be) University Bengaluru, Karnataka, India</li>
+            <li>Dr. M Purushotham Reddy, Institute of Aeronautical Engineering Hyderabad, Telangana, India</li>
+            <li>Dr. Narayana Rao Appini, NBKR Institute of Science and Technology Vidyanagar Kota SPSR Nellore, Andhra
+              Pradesh, India</li>
+            <li>Dr Singam Jayanthu, National Institute of Technology Rourkela, Odisha, India</li>
+            <li>Dr Shaik Mahammad Rafi, Annamacharya University, Andhra Pradesh, India</li>
+            <li>Dr. M Venkateswara Rao, Vignana Bharathi Institute of Technology Hyderabad, Telangana, India</li>
+            <li>Dr. Muralidhar Kurni, Anantha Lakshmi Institute of Technology &amp; Sciences (Autonomous) Anantapur,
+              Andhra Pradesh, India</li>
+            <li>Dr. Shaik Salma Begum, Seshadri Rao Gudlavalleru Engineering College, Andhra Pradesh, India</li>
+            <li>Dr. N V S K Vijayalakshmi K, Sir C R Reddy College of Engineering, Andhra Pradesh, India</li>
+            <li>Dr Smita Singh, Symbiosis Institute of Technology Nagpur, Maharashtra, India</li>
+            <li>Dr Satya Nagamani Tuta, Sir C R Reddy College of Engineering, Andhra Pradesh, India</li>
+            <li>Dr. M. Kamaraju, Seshadri Rao Gudlavalleru Engineering College, Andhra Pradesh, India</li>
+            <li>Dr Bandi Ranjitha, Guru Nanak Institute of Technology, Telangana, India</li>
+            <li>Dr. M. Subba Rao, Annamacharya University, Andhra Pradesh, India</li>
+            <li>Dr. A Vishnuvardhan Reddy, G Pulla Reddy Engineering College Kurnool, Andhra Pradesh, India</li>
+            <li>Dr. Juhi Nishat Ansari, PDA College of Engineering Kalaburagi, Karnataka, India</li>
+            <li>Dr. A. Radha Krishna, Pragati Engineering College Surampalem, Andhra Pradesh, India</li>
+            <li>Dr. M Nagaraju, Institute of Aeronautical Engineering, Telangana, India</li>
+            <li>G. Geetha, B V Raju Institute of Technology, Telangana, India</li>
+            <li>Dr. M Geetha Yadav, Malla Reddy University, Telangana, India</li>
+            <li>Dr Krishnaveni Garlapati, Sir C R Reddy College of Engineering, Andhra Pradesh, India</li>
+            <li>Dr. Venkatesh B, BVRIT Hyderabad College of Engineering for Women, Telangana, India</li>
+            <li>Dr Lalitha Bhavani Bikkina, Sir C R Reddy College of Engineering, Andhra Pradesh, India</li>
+            <li>Dr. K Himabindu, Parul University, Andhra Pradesh, India</li>
+            <li>Dr Thoutireddy Shilpa, B V Raju Institute of Technology, Telangana, India</li>
+            <li>Dr. Venkatakotireddy G, Holymary Institute of Technology and Science, Telangana, India</li>
+            <li>Dr. P Siva Satya Prasad, Aditya University, Andhra Pradesh, India</li>
+            <li>Dr Rasmita Kumari Mohanty, Mahatma Gandhi Institute of Technology, Telangana, India</li>
+            <li>Dr. N. Srinivas, Vignana Bharathi Institute of Technology, Telangana, India</li>
+            <li>Dr. Ch. Srinivasulu, Institute of Aeronautical Engineering, Telangana, India</li>
+            <li>Dr Shaik Naseema, Annamacharya University, Andhra Pradesh, India</li>
+            <li>Dr M Saranya, Paavai Engineering College, Tamil Nadu, India</li>
+            <li>Dr. J. Vamsinath, IFHE Hyderabad, Telangana, India</li>
+            <li>Dr P. Rahul Das, Geethanjali College of Engineering and Technology, Telangana, India</li>
+            <li>Dr Ramakrishna Gandi, Geethanjali College of Engineering and Technology, Telangana, India</li>
+            <li>Dr. Attili Venkata Ramana, Geethanjali College of Engineering and Technology, Telangana, India</li>
+            <li>Dr. Kogila Raghu, Geethanjali College of Engineering and Technology, Telangana, India</li>
+            <li>Dr. Gandrakoti Lokeshwari, Geethanjali College of Engineering and Technology, Telangana, India</li>
+            <li>Dr. G Kalyani, Geethanjali College of Engineering and Technology, Telangana, India</li>
+            <li>Mr. Mohan Kumar Sonne Gowda, Senior Audit Manager, HSBC Bank N.A., USA</li>
+            <li>Mr. Nagabhushanam Bheemisetty, Independent Researcher, USA</li>
+            <li>Mr. Venkat sunil kumar indurthy, Software Developer, Compunnel Software Group Inc, USA</li>
+            <li>Mr. Venkata Raja Anil Kumar Suddala, Sr Devops Engineer, Sigma IT Corp, USA</li>
+            <li>Mr. NagaVenkataSriramachandraSaiPrasanth Achalla, Senior IT specialist, Abbott Laboratories, USA</li>
+            <li>Mr. Rajesh Kumar Bandaru, Data Automation Specialist, Kalderos Inc, USA</li>
+            <li>Mr. Murugan Ambalakannu, Director Consulting Services, CGI, USA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="keynote" class="content-section">
+      <h2 class="border-bottom">Keynote Sessions</h2>
+
+      <div class="speakers-container-sg">
+
+        <!-- Speaker 1 -->
+        <div class="speaker-profile-card-sg shadow bg-white">
+          <div class="speaker-avatar-wrap-sg portrait-frame">
+            <img src="./assets/27/Ms.RajalakshmiSrinivasan.png" alt="Ms. Rajalakshmi Srinivasan" class="speaker-img-sg">
+          </div>
+          <div class="speaker-content-sg">
+            <div class="speaker-meta-sg">
+              <h3 class="speaker-name-sg">Ms. Rajalakshmi Srinivasan</h3>
+              <p class="speaker-title-sg">Director - Product Management</p>
+              <p class="speaker-org-sg">Zoho Corporation Pvt. Ltd.</p>
+            </div>
+            <hr class="speaker-divider-sg">
+            <div class="speaker-body-sg">
+              <h5 class="bio-heading-sg">Biography</h5>
+              <p class="speaker-bio-sg">
+                Rajalakshmi Srinivasan, or Raji as she’s fondly called, is a Director of Product Management at Zoho
+                Corp. In her 26+ years journey with the company, she has gained extensive experience ranging from
+                database scaling and network monitoring to application performance tracking and end-user-experience
+                management. She currently leads a team that works on the Robotic Process Automation (RPA) product at
+                Zoho Corp.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Speaker 2 -->
+        <div class="speaker-profile-card-sg shadow bg-white">
+          <div class="speaker-avatar-wrap-sg portrait-frame">
+            <img src="./assets/27/Dr.JunhuaDing.jpg" alt="Dr. Junhua Ding" class="speaker-img-sg">
+          </div>
+          <div class="speaker-content-sg">
+            <div class="speaker-meta-sg">
+              <h3 class="speaker-name-sg">Dr. Junhua Ding</h3>
+              <p class="speaker-title-sg">Reinburg Endowed Professor, Chair of Data Science Department</p>
+              <p class="speaker-org-sg">University of North Texas, USA</p>
+            </div>
+            <hr class="speaker-divider-sg">
+            <div class="speaker-body-sg">
+              <h5 class="bio-heading-sg">Biography</h5>
+              <p class="speaker-bio-sg">
+                Dr. Junhua Ding is a distinguished academic with a Ph.D. from Florida International University and
+                postgraduate studies from Nanjing University, China. His/Her research interests span Data Science,
+                Artificial Intelligence, Software Engineering, and Biomedical Computation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pre Conference Workshop Sub-section -->
+      <div class="inaugural-session-sg mt-5">
+
+        <h2 class="border-bottom">Special invitees / Session chairs / Speakers of Pre Conference Workshop</h2>
+
+
+        <div class="speakers-container-horiz">
+
+          <!-- Pre Conference Speaker 1: Sandeep Kumar Gudupati -->
+          <div class="speaker-card-horiz shadow bg-white">
+            <div class="speaker-avatar-horiz portrait-frame">
+              <img src="./assets/27/AvinashKhanderi.jpeg" alt="Mr. Sandeep Kumar Gudupati" class="speaker-img-sg">
+            </div>
+            <div class="speaker-content-sg">
+              <div class="speaker-meta-sg">
+                <h3 class="speaker-name-sg">Mr. Avinash Khanderi</h3>
+                <p class="speaker-title-sg">Senior Member of Technical Staff, Salesforce</p>
+                <p class="speaker-org-sg">California, United States of America</p>
+              </div>
+              <hr class="speaker-divider-sg">
+              <div class="speaker-body-sg">
+                <h5 class="bio-heading-sg">Topic</h5>
+                <p class="speaker-bio-sg">
+                  AI-Driven Innovation: Transforming Industries Through Intelligent Technologies
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pre Conference Speaker 2: Kiran Kumar Kakkireni -->
+          <div class="speaker-card-horiz shadow bg-white">
+            <div class="speaker-avatar-horiz portrait-frame">
+              <img src="./assets/27/KiranKumarKakkireni.jpeg" alt="Mr. Kiran Kumar Kakkireni" class="speaker-img-sg">
+            </div>
+            <div class="speaker-content-sg">
+              <div class="speaker-meta-sg">
+                <h3 class="speaker-name-sg">Mr. Kiran Kumar Kakkireni</h3>
+                <p class="speaker-title-sg">Chief Technology Officer (CTO), Information Technology</p>
+                <p class="speaker-org-sg">Northwestern Polytechnic University, California, USA</p>
+              </div>
+              <hr class="speaker-divider-sg">
+              <div class="speaker-body-sg">
+                <h5 class="bio-heading-sg">Topic</h5>
+                <p class="speaker-bio-sg">
+                  Emerging Technologies in Higher Education: AI, Cloud, and the Future of Digital Learning
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pre Conference Speaker 3: Srinikhil Chakilam -->
+          <div class="speaker-card-horiz shadow bg-white">
+            <div class="speaker-avatar-horiz portrait-frame">
+              <img src="./assets/27/SrinikhilChakilam.jpeg" alt="Mr. Srinikhil Chakilam" class="speaker-img-sg">
+            </div>
+            <div class="speaker-content-sg">
+              <div class="speaker-meta-sg">
+                <h3 class="speaker-name-sg">Mr. Srinikhil Chakilam</h3>
+                <p class="speaker-title-sg">Senior Software Engineer, Mastercard</p>
+                <p class="speaker-org-sg">St. Louis, Missouri, USA</p>
+              </div>
+              <hr class="speaker-divider-sg">
+              <div class="speaker-body-sg">
+                <h5 class="bio-heading-sg">Topic</h5>
+                <p class="speaker-bio-sg">
+                  Building Scalable Payment Systems: Software Engineering Practices for the Digital Economy
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+
+    </section>
+
+
+
+    <section id="contact-us" class="content-section">
+      <h2 class="border-bottom">Contact Us</h2>
+      <h5>Conference Secretariat</h5>
+      <p>
+        Department of Computer Science and Engineering,<br>
+        VNR Vignana Jyothi Institute of Engineering and Technology,<br>
+        Pragathi Nagar, Nizampet (S.O), Hyderabad, Telangana, India-500118.<br>
+        e-Mail: <a href="mailto:icacecs2027crc@gmail.com">icacecs2027crc@gmail.com</a><br>
+
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Mail</th>
+          </tr>
+        </thead>
+        <tbody>
+
+          <tr>
+            <td>Dr. P. Tejaswi</td>
+            <td>+919676722345</td>
+            <td><a href="mailto:tejaswi_p@vnrvjiet.in">tejaswi_p@vnrvjiet.in</a></td>
+          </tr>
+          <tr>
+            <td>Dr. N. Sandeep Chaitanya</td>
+            <td>+919885432106</td>
+            <td><a href="mailto:sandeepchaitanya_n@vnrvjiet.in">sandeepchaitanya_n@vnrvjiet.in</a></td>
+          </tr>
+          <tr>
+            <td>Dr. M. Ravi Kanth</td>
+            <td>+919966556723</td>
+            <td><a href="mailto:ravikanth_m@vnrvjiet.in">ravikanth_m@vnrvjiet.in</a></td>
+          </tr>
+          <tr>
+            <td>Dr. P. Bharath Kumar Chowdary</td>
+            <td>+919505758154</td>
+            <td><a href="mailto:bharathkumar_p@vnrvjiet.in">bharathkumar_p@vnrvjiet.in</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="container mt-5">
+        <h3 class="border-bottom text-center">Our College Location</h3>
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-8 col-lg-10">
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3804.344880720254!2d78.3828276751684!3d17.53875928337447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb8e0ab28e0975%3A0x7b048b2858fdee94!2sVallurupalli%20Nageswara%20Rao%20Vignana%20Jyothi%20Institute%20of%20Engineering%20%26Technology!5e0!3m2!1sen!2sin!4v1731694537559!5m2!1sen!2sin"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="content-section">
+      <div class="year-gallery">
+        <!-- Year 2025 -->
+        <div class="gallery-year">
+          <h2 class="year-title mt-3 fw-bold">ICACECS 2025</h2>
+          <div class="gallery-grid">
+            <img src="./2025/assets/25conpic%20.jpeg" alt="2025 Conference" class="gallery-item">
+          </div>
+        </div>
+
+        <!-- Year 2024 -->
+        <div class="gallery-year">
+          <h2 class="year-title mt-3 fw-bold">ICACECS 2024</h2>
+          <div class="gallery-grid">
+            <img src="./2024/gallery/24img.JPG" alt="2024 Image 1" class="gallery-item">
+            <img src="./2024/gallery/24img4.JPG" alt="2024 Image 2" class="gallery-item">
+            <img src="./2024/gallery/24img3.JPG" alt="2024 Image 3" class="gallery-item">
+            <img src="./2024/gallery/24img4.JPG" alt="2023 Image 1" class="gallery-item">
+            <img src="./2024/gallery/24img5.JPG" alt="2023 Image 1" class="gallery-item">
+            <img src="./2024/gallery/24img7.JPG" alt="2023 Image 1" class="gallery-item">
+            <img src="./2024/gallery/24img8.jpg" alt="2023 Image 1" class="gallery-item">
+          </div>
+        </div>
+
+        <!-- Year 2023 -->
+        <div class="gallery-year">
+          <h2 class="year-title mt-3 fw-bold">ICACECS 2023</h2>
+          <div class="gallery-grid">
+            <img src="./2023/gallery/23img2.jpg" alt="2023 Image 1" class="gallery-item">
+            <img src="./2023/gallery/23img3.JPG" alt="2023 Image 1" class="gallery-item">
+            <img src="./2023/gallery/23img4.JPG" alt="2023 Image 1" class="gallery-item">
+            <img src="./2023/gallery/23img7.jpg" alt="2023 Image 1" class="gallery-item">
+            <img src="./2023/gallery/23img5.JPG" alt="2023 Image 1" class="gallery-item">
+            <img src="./2023/gallery/23img6.jpg" alt="2023 Image 1" class="gallery-item">
+
+          </div>
+        </div>
+
+        <!-- Year 2022 -->
+        <div class="gallery-year">
+          <h2 class="year-title mt-3 fw-bold">ICACECS 2022</h2>
+          <div class="gallery-grid">
+            <img src="./2022/gallery/22img.JPG" alt="2022 Image 1" class="gallery-item">
+          </div>
+        </div>
+
+        <!-- Year 2021 -->
+        <div class="gallery-year">
+          <h2 class="year-title mt-3 fw-bold">ICACECS 2021</h2>
+          <div class="gallery-grid">
+            <img src="./2021/gallery/21img.jpg" alt="2021 Image 1" class="gallery-item">
+            <img src="./2021/gallery/21img2.jpg" alt="2021 Image 2" class="gallery-item">
+            <img src="./2021/gallery/21img3.jpg" alt="2021 Image 3" class="gallery-item">
+          </div>
+        </div>
+
+        <!-- Year 2020 -->
+        <div class="gallery-year ">
+          <h2 class="year-title mt-3 fw-bold">ICACECS 2020</h2>
+          <div class="gallery-grid">
+            <img src="./2020/gallery/20img.JPG" alt="2020 Image 1" class="gallery-item">
+            <img src="./2020/gallery/20img2.JPG" alt="2020 Image 2" class="gallery-item">
+            <img src="./2020/gallery/20img3.JPG" alt="2020 Image 3" class="gallery-item">
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal -->
+      <div id="image-modal" class="modal">
+        <span id="modal-close" class="modal-close">&times;</span>
+        <img id="modal-image" class="modal-content" alt="Expanded View">
+
+      </div>
+
+
+
+
+
+
+    </section>
+    <section id="previous-conferences" class="content-section">
+      <h2>Previous Conferences</h2>
+      <p>Content here...</p>
+    </section>
+    <section id="icacecs2020" class="content-section">
+      <h2>ICACECS-2020</h2>
+      <h5>The proceedings of ICACECS-2020 are Published by Springer Nature.</h5>
+
+      <h6>
+        <a href="https://link.springer.com/book/10.1007/978-981-15-9293-5" target="_blank">ICACECS 2020 - LAIS</a>
+      </h6>
+      <h6>
+        <a href="https://link.springer.com/book/10.1007/978-981-33-4046-6" target="_blank">ICACECS 2020 - AIS</a>
+      </h6>
+
+
+    </section>
+
+    <section id="icacecs2021" class="content-section">
+      <h2>ICACECS-2021</h2>
+      <h5>The proceedings of ICACECS-2021 are Published by Springer Nature.</h5>
+
+      <h6>
+        <a href="https://link.springer.com/book/10.1007/978-981-16-7389-4" target="_blank">ICACECS 2021 - AIS</a>
+      </h6>
+
+
+    </section>
+    <section id="icacecs2022" class="content-section">
+      <h2>ICACECS-2022</h2>
+      <h5>The proceedings of ICACECS-2022 are Published by Springer Nature.</h5>
+
+      <h6>
+        <a href="https://link.springer.com/book/10.1007/978-981-19-9228-5" target="_blank">ICACECS 2022 -LNNS</a>
+      </h6>
+
+    </section>
+    <section id="icacecs2023" class="content-section">
+      <h2>ICACECS-2023</h2>
+      <h5>The proceedings of ICACECS-2023 are Published by Springer Nature.</h5>
+      <h6>
+        <a href="https://www.atlantis-press.com/proceedings/icacecs-23" target="_blank">ICACECS 2023 -AHCS</a>
+      </h6>
+    </section>
+    <section id="icacecs2024" class="content-section">
+      <h2>ICACECS-2024</h2>
+      <h5>The proceedings of ICACECS-2024 are Published by Springer Nature.</h5>
+      <h6>
+        <a href="https://link.springer.com/book/9789819644094" target="_blank">ICACECS 2024</a>
+      </h6>
+
+    </section>
+  </main>
+
+
+  <style>
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0 10px;
+      /* Adds space between rows */
+    }
+
+    th,
+    td {
+      padding: 10px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    td a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    td a:hover {
+      text-decoration: underline;
+    }
+  </style>
+  <!-- Footer -->
+  <!-- Footer -->
+  <footer class="footer text-center mt-5 text-md-left">
+    <div class="container">
+      <div class="row justify-content-center">
+
+        <!-- ICACECS Info -->
+        <div class="col-md-4">
+          <h6 class="text-uppercase">ICACECS</h6>
+          <p>International Conference on Advances in Computer Engineering and Communication Systems</p>
+        </div>
+
+        <!-- Useful Links 1 -->
+        <div class="col-md-3">
+          <h6 class="text-uppercase">Useful Links</h6>
+          <p><a href="javascript:void(0)" onclick="showSection('call-for-paper')">CALL FOR PAPER</a></p>
+          <p>PROGRAMME SCHEDULE</p>
+          <p>REGISTRATION</p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-4">
+          <h6 class="text-uppercase">Contact</h6>
+          <p>Pragathi Nagar, Nizampet (S.O), Hyderabad, Telangana, India-500118.</p>
+          <p>Email: <a href="mailto:icacecs2027crc@gmail.com">icacecs2027crc@gmail.com</a></p>
+
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="row">
+        <div class="col-12">
+          <hr class="bg-light">
+          <p class="copyright">2027 Copyright:
+            <a href="">ICACECS | ALL RIGHTS RESERVED</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+<script>
+  const url = "./assets/27/ICACECS_2027_final_schedule.pdf";
+
+  let pdfDoc = null,
+    pageNum = 1,
+    pageRendering = false,
+    pageNumPending = null,
+    scale = 1.5,
+    canvas = document.getElementById("pdf-canvas"),
+    ctx = canvas ? canvas.getContext("2d") : null;
+
+  if (canvas && ctx) {
+    pdfjsLib.getDocument(url).promise.then(function (pdfDoc_) {
+      pdfDoc = pdfDoc_;
+      const pageCount = document.getElementById("page-count");
+      if (pageCount) pageCount.textContent = pdfDoc.numPages;
+      renderPage(pageNum);
+    });
+  }
+
+  function renderPage(num) {
+    pageRendering = true;
+    pdfDoc.getPage(num).then(function (page) {
+      const viewport = page.getViewport({ scale: scale });
+      canvas.height = viewport.height;
+      canvas.width = viewport.width;
+
+      const renderContext = {
+        canvasContext: ctx,
+        viewport: viewport,
+      };
+      const renderTask = page.render(renderContext);
+
+      renderTask.promise.then(function () {
+        pageRendering = false;
+        document.getElementById("page-num").textContent = num;
+
+        if (pageNumPending !== null) {
+          renderPage(pageNumPending);
+          pageNumPending = null;
+        }
+      });
+    });
+  }
+
+  function queueRenderPage(num) {
+    if (pageRendering) {
+      pageNumPending = num;
+    } else {
+      renderPage(num);
+    }
+  }
+
+  function nextPage() {
+    if (pageNum >= pdfDoc.numPages) return;
+    pageNum++;
+    queueRenderPage(pageNum);
+  }
+
+  function prevPage() {
+    if (pageNum <= 1) return;
+    pageNum--;
+    queueRenderPage(pageNum);
+  }
+</script>
+
+<!-- Script Initialization -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script>
+
+  // Function to show the corresponding section when a link is clicked
+  function showSection(sectionId) {
+    const sections = document.querySelectorAll('.content-section');
+    sections.forEach(section => {
+      section.classList.remove('active');
+    });
+    const sectionToShow = document.getElementById(sectionId);
+    if (sectionToShow) {
+      sectionToShow.classList.add('active');
+      window.scrollTo(0, 0);
+    }
+  }
+  // Show the 'home' section by default when the page loads
+  document.addEventListener("DOMContentLoaded", function () {
+    showSection('home');
+  });
+
+  const link1 = document.getElementById('submissionLink');
+  const msg1 = document.getElementById('msg');
+  if (link1 && msg1) {
+    link1.addEventListener('click', function (event) {
+      event.preventDefault();
+      msg1.style.display = 'block';
+    });
+  }
+
+  // Second link
+  const link2 = document.getElementById('submissionLink-2');
+  const msg2 = document.getElementById('msg-2');
+  if (link2 && msg2) {
+    link2.addEventListener('click', function (event) {
+      event.preventDefault();
+      msg2.style.display = 'block';
+    });
+  }
+</script>
+
+</html>
